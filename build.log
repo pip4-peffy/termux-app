@@ -1,0 +1,1655 @@
+Initialized native services in: /data/data/com.termux/files/home/.gradle/native
+Initialized jansi services in: /data/data/com.termux/files/home/.gradle/native
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Starting process 'Gradle build daemon'. Working directory: /data/data/com.termux/files/home/.gradle/daemon/9.2.1 Command: /data/data/com.termux/files/usr/lib/jvm/java-21-openjdk/bin/java --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.xml/javax.xml.namespace=ALL-UNNAMED --add-opens=java.base/java.time=ALL-UNNAMED -Xmx2048M -Dfile.encoding=UTF-8 -Duser.country -Duser.language=en -Duser.variant -cp /data/data/com.termux/files/home/.gradle/wrapper/dists/gradle-9.2.1-bin/2t0n5ozlw9xmuyvbp7dnzaxug/gradle-9.2.1/lib/gradle-daemon-main-9.2.1.jar -javaagent:/data/data/com.termux/files/home/.gradle/wrapper/dists/gradle-9.2.1-bin/2t0n5ozlw9xmuyvbp7dnzaxug/gradle-9.2.1/lib/agents/gradle-instrumentation-agent-9.2.1.jar org.gradle.launcher.daemon.bootstrap.GradleDaemon 9.2.1
+Successfully started process 'Gradle build daemon'
+An attempt to start the daemon took 1.207 secs.
+The client will now receive all logging from the daemon (pid: 11361). The daemon log file: /data/data/com.termux/files/home/.gradle/daemon/9.2.1/daemon-11361.out.log
+Daemon will be stopped at the end of the build 
+Using 8 worker leases.
+Operational build model parameters: {requiresToolingModels=false, parallelProjectExecution=false, configureOnDemand=false, configurationCache=false, configurationCacheParallelStore=false, configurationCacheParallelLoad=true, isolatedProjects=false, parallelProjectConfiguration=false, intermediateModelCache=false, parallelToolingApiActions=false, invalidateCoupledProjects=false, modelAsProjectDependency=false, resilientModelBuilding=false}
+Received JVM installation metadata from '/data/data/com.termux/files/usr/lib/jvm/java-21-openjdk': {JAVA_HOME=/data/data/com.termux/files/usr/lib/jvm/java-21-openjdk, JAVA_VERSION=21.0.11, JAVA_VENDOR=Termux, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=21.0.11, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=21.0.11, VM_VENDOR=Termux, OS_ARCH=aarch64}
+Watching the file system is configured to be enabled if available
+File system watching is inactive
+Starting Build
+Settings evaluated using settings file '/data/data/com.termux/files/home/termux-app/settings.gradle'.
+Projects loaded. Root project using build file '/data/data/com.termux/files/home/termux-app/build.gradle'.
+Included projects: [root project 'termux-app', project ':app', project ':terminal-emulator', project ':terminal-view', project ':termux-shared']
+
+> Configure project :
+Evaluating root project 'termux-app' using build file '/data/data/com.termux/files/home/termux-app/build.gradle'.
+
+> Configure project :app
+Evaluating project ':app' using build file '/data/data/com.termux/files/home/termux-app/app/build.gradle'.
+Resolved plugin [id: 'com.android.application']
+WARNING: The option setting 'android.aapt2FromMavenOverride=/data/data/com.termux/files/usr/bin/aapt2' is experimental.
+Using default execution profile
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+
+> Configure project :terminal-emulator
+Evaluating project ':terminal-emulator' using build file '/data/data/com.termux/files/home/termux-app/terminal-emulator/build.gradle'.
+Using default execution profile
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+
+> Configure project :terminal-view
+Evaluating project ':terminal-view' using build file '/data/data/com.termux/files/home/termux-app/terminal-view/build.gradle'.
+Using default execution profile
+
+> Configure project :termux-shared
+Evaluating project ':termux-shared' using build file '/data/data/com.termux/files/home/termux-app/termux-shared/build.gradle'.
+Using default execution profile
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+C/C++: android.ndkVersion from module build.gradle is [29.0.14206865]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is /data/data/com.termux/files/home/android-sdk
+All projects evaluated.
+Task name matched 'assembleDebug'
+Selected primary task 'assembleDebug' from project :
+Tasks to be executed: [task ':app:preBuild', task ':app:preDebugBuild', task ':app:mergeDebugNativeDebugMetadata', task ':app:downloadBootstraps', task ':app:generateDebugBuildConfig', task ':app:javaPreCompileDebug', task ':terminal-emulator:preBuild', task ':terminal-emulator:preDebugBuild', task ':terminal-emulator:writeDebugAarMetadata', task ':terminal-view:preBuild', task ':terminal-view:preDebugBuild', task ':terminal-view:writeDebugAarMetadata', task ':termux-shared:preBuild', task ':termux-shared:preDebugBuild', task ':termux-shared:writeDebugAarMetadata', task ':app:checkDebugAarMetadata', task ':terminal-emulator:processDebugNavigationResources', task ':terminal-view:processDebugNavigationResources', task ':termux-shared:processDebugNavigationResources', task ':app:processDebugNavigationResources', task ':app:compileDebugNavigationResources', task ':app:generateDebugResValues', task ':terminal-emulator:generateDebugResValues', task ':terminal-emulator:generateDebugResources', task ':terminal-emulator:packageDebugResources', task ':terminal-view:generateDebugResValues', task ':terminal-view:generateDebugResources', task ':terminal-view:packageDebugResources', task ':termux-shared:generateDebugResValues', task ':termux-shared:generateDebugResources', task ':termux-shared:packageDebugResources', task ':app:mapDebugSourceSetPaths', task ':app:generateDebugResources', task ':app:mergeDebugResources', task ':app:packageDebugResources', task ':app:parseDebugLocalResources', task ':app:createDebugCompatibleScreenManifests', task ':app:extractDeepLinksDebug', task ':terminal-emulator:extractDeepLinksDebug', task ':terminal-emulator:processDebugManifest', task ':terminal-view:extractDeepLinksDebug', task ':terminal-view:processDebugManifest', task ':termux-shared:extractDeepLinksDebug', task ':termux-shared:processDebugManifest', task ':app:processDebugMainManifest', task ':app:processDebugManifest', task ':app:processDebugManifestForPackage', task ':terminal-emulator:compileDebugLibraryResources', task ':terminal-emulator:parseDebugLocalResources', task ':terminal-emulator:generateDebugRFile', task ':terminal-view:compileDebugLibraryResources', task ':terminal-view:parseDebugLocalResources', task ':terminal-view:generateDebugRFile', task ':termux-shared:compileDebugLibraryResources', task ':termux-shared:parseDebugLocalResources', task ':termux-shared:generateDebugRFile', task ':app:processDebugResources', task ':terminal-emulator:javaPreCompileDebug', task ':terminal-emulator:compileDebugJavaWithJavac', task ':terminal-emulator:bundleLibCompileToJarDebug', task ':terminal-view:javaPreCompileDebug', task ':terminal-view:compileDebugJavaWithJavac', task ':terminal-view:bundleLibCompileToJarDebug', task ':termux-shared:javaPreCompileDebug', task ':termux-shared:compileDebugJavaWithJavac', task ':termux-shared:bundleLibCompileToJarDebug', task ':app:compileDebugJavaWithJavac', task ':app:mergeDebugShaders', task ':app:compileDebugShaders', task ':app:generateDebugAssets', task ':terminal-emulator:mergeDebugShaders', task ':terminal-emulator:compileDebugShaders', task ':terminal-emulator:generateDebugAssets', task ':terminal-emulator:mergeDebugAssets', task ':terminal-view:mergeDebugShaders', task ':terminal-view:compileDebugShaders', task ':terminal-view:generateDebugAssets', task ':terminal-view:mergeDebugAssets', task ':termux-shared:mergeDebugShaders', task ':termux-shared:compileDebugShaders', task ':termux-shared:generateDebugAssets', task ':termux-shared:mergeDebugAssets', task ':app:mergeDebugAssets', task ':app:compressDebugAssets', task ':app:l8DexDesugarLibDebug', task ':app:processDebugJavaRes', task ':terminal-emulator:processDebugJavaRes', task ':terminal-view:processDebugJavaRes', task ':termux-shared:processDebugJavaRes', task ':app:mergeDebugJavaResource', task ':app:checkDebugDuplicateClasses', task ':app:desugarDebugFileDependencies', task ':app:mergeExtDexDebug', task ':termux-shared:bundleLibRuntimeToJarDebug', task ':terminal-emulator:bundleLibRuntimeToJarDebug', task ':terminal-view:bundleLibRuntimeToJarDebug', task ':app:mergeLibDexDebug', task ':app:dexBuilderDebug', task ':app:mergeProjectDexDebug', task ':app:configureNdkBuildDebug[arm64-v8a]', task ':app:buildNdkBuildDebug[arm64-v8a]', task ':app:configureNdkBuildDebug[armeabi-v7a]', task ':app:buildNdkBuildDebug[armeabi-v7a]', task ':app:configureNdkBuildDebug[x86]', task ':app:buildNdkBuildDebug[x86]', task ':app:configureNdkBuildDebug[x86_64]', task ':app:buildNdkBuildDebug[x86_64]', task ':app:mergeDebugJniLibFolders', task ':terminal-emulator:configureNdkBuildDebug[arm64-v8a]', task ':terminal-emulator:buildNdkBuildDebug[arm64-v8a]', task ':terminal-emulator:configureNdkBuildDebug[armeabi-v7a]', task ':terminal-emulator:buildNdkBuildDebug[armeabi-v7a]', task ':terminal-emulator:configureNdkBuildDebug[x86]', task ':terminal-emulator:buildNdkBuildDebug[x86]', task ':terminal-emulator:configureNdkBuildDebug[x86_64]', task ':terminal-emulator:buildNdkBuildDebug[x86_64]', task ':terminal-emulator:mergeDebugJniLibFolders', task ':terminal-emulator:mergeDebugNativeLibs', task ':terminal-emulator:copyDebugJniLibsProjectOnly', task ':terminal-view:mergeDebugJniLibFolders', task ':terminal-view:mergeDebugNativeLibs', task ':terminal-view:copyDebugJniLibsProjectOnly', task ':termux-shared:configureNdkBuildDebug[arm64-v8a]', task ':termux-shared:buildNdkBuildDebug[arm64-v8a]', task ':termux-shared:configureNdkBuildDebug[armeabi-v7a]', task ':termux-shared:buildNdkBuildDebug[armeabi-v7a]', task ':termux-shared:configureNdkBuildDebug[x86]', task ':termux-shared:buildNdkBuildDebug[x86]', task ':termux-shared:configureNdkBuildDebug[x86_64]', task ':termux-shared:buildNdkBuildDebug[x86_64]', task ':termux-shared:mergeDebugJniLibFolders', task ':termux-shared:mergeDebugNativeLibs', task ':termux-shared:copyDebugJniLibsProjectOnly', task ':app:mergeDebugNativeLibs', task ':app:stripDebugDebugSymbols', task ':app:validateSigningDebug', task ':app:writeDebugAppMetadata', task ':app:writeDebugSigningConfigVersions', task ':app:packageDebug', task ':app:createDebugApkListingFileRedirect', task ':app:assembleDebug', task ':terminal-emulator:checkDebugAarMetadata', task ':terminal-emulator:stripDebugDebugSymbols', task ':terminal-emulator:copyDebugJniLibsProjectAndLocalJars', task ':terminal-emulator:extractDebugAnnotations', task ':terminal-emulator:extractDeepLinksForAarDebug', task ':terminal-emulator:mergeDebugGeneratedProguardFiles', task ':terminal-emulator:mergeDebugConsumerProguardFiles', task ':terminal-emulator:prepareDebugArtProfile', task ':terminal-emulator:prepareLintJarForPublish', task ':terminal-emulator:mergeDebugJavaResource', task ':terminal-emulator:syncDebugLibJars', task ':terminal-emulator:bundleDebugAar', task ':terminal-emulator:assembleDebug', task ':terminal-view:checkDebugAarMetadata', task ':terminal-view:stripDebugDebugSymbols', task ':terminal-view:copyDebugJniLibsProjectAndLocalJars', task ':terminal-view:extractDebugAnnotations', task ':terminal-view:extractDeepLinksForAarDebug', task ':terminal-view:mergeDebugGeneratedProguardFiles', task ':terminal-view:mergeDebugConsumerProguardFiles', task ':terminal-view:prepareDebugArtProfile', task ':terminal-view:prepareLintJarForPublish', task ':terminal-view:mergeDebugJavaResource', task ':terminal-view:syncDebugLibJars', task ':terminal-view:bundleDebugAar', task ':terminal-view:assembleDebug', task ':termux-shared:checkDebugAarMetadata', task ':termux-shared:stripDebugDebugSymbols', task ':termux-shared:copyDebugJniLibsProjectAndLocalJars', task ':termux-shared:extractDebugAnnotations', task ':termux-shared:extractDeepLinksForAarDebug', task ':termux-shared:mergeDebugGeneratedProguardFiles', task ':termux-shared:mergeDebugConsumerProguardFiles', task ':termux-shared:prepareDebugArtProfile', task ':termux-shared:prepareLintJarForPublish', task ':termux-shared:mergeDebugJavaResource', task ':termux-shared:syncDebugLibJars', task ':termux-shared:bundleDebugAar', task ':termux-shared:assembleDebug']
+Tasks that were excluded: []
+work action Parameters of DexingWithClasspathTransform (Thread[#82,Execution worker,5,main]) started.
+work action org.gradle.api.internal.artifacts.transform.DefaultTransformUpstreamDependenciesResolver$FinalizeTransformDependenciesFromSelectedArtifacts$CalculateFinalDependencies@73737779 (Thread[#81,included builds,5,main]) started.
+work action Dependencies for project :terminal-emulator {artifactType=android-classes-jar, dexing-component-attributes=ComponentSpecificParameters(minSdkVersion=21, debuggable=true, enableCoreLibraryDesugaring=true, enableGlobalSynthetics=false, enableApiModeling=false, dependenciesClassesAreInstrumented=false, asmTransformComponent=null, useJacocoTransformInstrumentation=false, enableDesugaring=true, needsClasspath=true, useFullClasspath=false, componentIfUsingFullClasspath=null)} (Thread[#81,included builds,5,main]) started.
+Resolve mutations for :app:preBuild (Thread[#82,Execution worker,5,main]) started.
+:app:preBuild (Thread[#82,Execution worker,5,main]) started.
+
+> Task :app:preBuild UP-TO-DATE
+Skipping task ':app:preBuild' as it has no actions.
+Resolve mutations for :app:preDebugBuild (Thread[#82,Execution worker,5,main]) started.
+:app:preDebugBuild (Thread[#82,Execution worker,5,main]) started.
+
+> Task :app:preDebugBuild UP-TO-DATE
+Skipping task ':app:preDebugBuild' as it has no actions.
+Resolve mutations for :app:mergeDebugNativeDebugMetadata (Thread[#82,Execution worker,5,main]) started.
+:app:mergeDebugNativeDebugMetadata (Thread[#82,Execution worker,5,main]) started.
+
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+Skipping task ':app:mergeDebugNativeDebugMetadata' as it has no source files and no previous output files.
+Resolve mutations for :app:downloadBootstraps (Thread[#82,Execution worker,5,main]) started.
+:app:downloadBootstraps (Thread[#82,Execution worker,5,main]) started.
+
+> Task :app:downloadBootstraps
+Caching disabled for task ':app:downloadBootstraps' because:
+  Build cache is disabled
+Task ':app:downloadBootstraps' is not up-to-date because:
+  Task has not declared any outputs despite executing actions.
+Resolve mutations for :app:generateDebugBuildConfig (Thread[#82,Execution worker,5,main]) started.
+:app:generateDebugBuildConfig (Thread[#82,Execution worker,5,main]) started.
+
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+Caching disabled for task ':app:generateDebugBuildConfig' because:
+  Build cache is disabled
+Skipping task ':app:generateDebugBuildConfig' as it is up-to-date.
+Resolve mutations for :app:javaPreCompileDebug (Thread[#82,Execution worker,5,main]) started.
+:app:javaPreCompileDebug (Thread[#82,Execution worker,5,main]) started.
+
+> Task :app:javaPreCompileDebug UP-TO-DATE
+Caching disabled for task ':app:javaPreCompileDebug' because:
+  Build cache is disabled
+Skipping task ':app:javaPreCompileDebug' as it is up-to-date.
+Resolve mutations for :terminal-emulator:preBuild (Thread[#82,Execution worker,5,main]) started.
+:terminal-emulator:preBuild (Thread[#82,Execution worker,5,main]) started.
+
+> Task :terminal-emulator:preBuild UP-TO-DATE
+Skipping task ':terminal-emulator:preBuild' as it has no actions.
+Resolve mutations for :terminal-emulator:preDebugBuild (Thread[#82,Execution worker,5,main]) started.
+:terminal-emulator:preDebugBuild (Thread[#82,Execution worker,5,main]) started.
+
+> Task :terminal-emulator:preDebugBuild UP-TO-DATE
+Skipping task ':terminal-emulator:preDebugBuild' as it has no actions.
+Resolve mutations for :terminal-emulator:writeDebugAarMetadata (Thread[#82,Execution worker,5,main]) started.
+:terminal-emulator:writeDebugAarMetadata (Thread[#82,Execution worker,5,main]) started.
+
+> Task :terminal-emulator:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':terminal-emulator:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':terminal-emulator:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :terminal-emulator) (Thread[#82,Execution worker,5,main]) started.
+Resolve mutations for :terminal-view:preBuild (Thread[#82,Execution worker,5,main]) started.
+:terminal-view:preBuild (Thread[#82,Execution worker,5,main]) started.
+
+> Task :terminal-view:preBuild UP-TO-DATE
+Skipping task ':terminal-view:preBuild' as it has no actions.
+Resolve mutations for :terminal-view:preDebugBuild (Thread[#82,Execution worker,5,main]) started.
+:terminal-view:preDebugBuild (Thread[#82,Execution worker,5,main]) started.
+
+> Task :terminal-view:preDebugBuild UP-TO-DATE
+Skipping task ':terminal-view:preDebugBuild' as it has no actions.
+Resolve mutations for :terminal-view:writeDebugAarMetadata (Thread[#82,Execution worker,5,main]) started.
+:terminal-view:writeDebugAarMetadata (Thread[#82,Execution worker,5,main]) started.
+
+> Task :terminal-view:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':terminal-view:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':terminal-view:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :terminal-view) (Thread[#82,Execution worker,5,main]) started.
+Resolve mutations for :termux-shared:preBuild (Thread[#82,Execution worker,5,main]) started.
+:termux-shared:preBuild (Thread[#85,Execution worker Thread 4,5,main]) started.
+
+> Task :termux-shared:preBuild UP-TO-DATE
+Skipping task ':termux-shared:preBuild' as it has no actions.
+Resolve mutations for :termux-shared:preDebugBuild (Thread[#85,Execution worker Thread 4,5,main]) started.
+:termux-shared:preDebugBuild (Thread[#85,Execution worker Thread 4,5,main]) started.
+
+> Task :termux-shared:preDebugBuild UP-TO-DATE
+Skipping task ':termux-shared:preDebugBuild' as it has no actions.
+Resolve mutations for :termux-shared:writeDebugAarMetadata (Thread[#85,Execution worker Thread 4,5,main]) started.
+:termux-shared:writeDebugAarMetadata (Thread[#85,Execution worker Thread 4,5,main]) started.
+
+> Task :termux-shared:writeDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':termux-shared:writeDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':termux-shared:writeDebugAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :termux-shared) (Thread[#85,Execution worker Thread 4,5,main]) started.
+Resolve mutations for :app:checkDebugAarMetadata (Thread[#85,Execution worker Thread 4,5,main]) started.
+:app:checkDebugAarMetadata (Thread[#85,Execution worker Thread 4,5,main]) started.
+
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':app:checkDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:checkDebugAarMetadata' as it is up-to-date.
+Resolve mutations for :terminal-emulator:processDebugNavigationResources (Thread[#85,Execution worker Thread 4,5,main]) started.
+:terminal-emulator:processDebugNavigationResources (Thread[#85,Execution worker Thread 4,5,main]) started.
+
+> Task :terminal-emulator:processDebugNavigationResources UP-TO-DATE
+Caching disabled for task ':terminal-emulator:processDebugNavigationResources' because:
+  Build cache is disabled
+Skipping task ':terminal-emulator:processDebugNavigationResources' as it is up-to-date.
+work action resolve debug (project :terminal-emulator) (Thread[#85,Execution worker Thread 4,5,main]) started.
+Resolve mutations for :terminal-view:processDebugNavigationResources (Thread[#85,Execution worker Thread 4,5,main]) started.
+:terminal-view:processDebugNavigationResources (Thread[#85,Execution worker Thread 4,5,main]) started.
+
+> Task :terminal-view:processDebugNavigationResources UP-TO-DATE
+Caching disabled for task ':terminal-view:processDebugNavigationResources' because:
+  Build cache is disabled
+Skipping task ':terminal-view:processDebugNavigationResources' as it is up-to-date.
+work action resolve debug (project :terminal-view) (Thread[#85,Execution worker Thread 4,5,main]) started.
+Resolve mutations for :termux-shared:processDebugNavigationResources (Thread[#87,Execution worker Thread 6,5,main]) started.
+:termux-shared:processDebugNavigationResources (Thread[#87,Execution worker Thread 6,5,main]) started.
+
+> Task :termux-shared:processDebugNavigationResources UP-TO-DATE
+Caching disabled for task ':termux-shared:processDebugNavigationResources' because:
+  Build cache is disabled
+Skipping task ':termux-shared:processDebugNavigationResources' as it is up-to-date.
+work action resolve debug (project :termux-shared) (Thread[#87,Execution worker Thread 6,5,main]) started.
+Resolve mutations for :app:processDebugNavigationResources (Thread[#84,Execution worker Thread 3,5,main]) started.
+:app:processDebugNavigationResources (Thread[#84,Execution worker Thread 3,5,main]) started.
+
+> Task :app:processDebugNavigationResources UP-TO-DATE
+Caching disabled for task ':app:processDebugNavigationResources' because:
+  Build cache is disabled
+Skipping task ':app:processDebugNavigationResources' as it is up-to-date.
+Resolve mutations for :app:compileDebugNavigationResources (Thread[#84,Execution worker Thread 3,5,main]) started.
+:app:compileDebugNavigationResources (Thread[#84,Execution worker Thread 3,5,main]) started.
+
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+Caching disabled for task ':app:compileDebugNavigationResources' because:
+  Build cache is disabled
+Skipping task ':app:compileDebugNavigationResources' as it is up-to-date.
+Resolve mutations for :app:generateDebugResValues (Thread[#84,Execution worker Thread 3,5,main]) started.
+:app:generateDebugResValues (Thread[#84,Execution worker Thread 3,5,main]) started.
+
+> Task :app:generateDebugResValues UP-TO-DATE
+Caching disabled for task ':app:generateDebugResValues' because:
+  Build cache is disabled
+Skipping task ':app:generateDebugResValues' as it is up-to-date.
+Resolve mutations for :terminal-emulator:generateDebugResValues (Thread[#84,Execution worker Thread 3,5,main]) started.
+:terminal-emulator:generateDebugResValues (Thread[#84,Execution worker Thread 3,5,main]) started.
+
+> Task :terminal-emulator:generateDebugResValues UP-TO-DATE
+Caching disabled for task ':terminal-emulator:generateDebugResValues' because:
+  Build cache is disabled
+Skipping task ':terminal-emulator:generateDebugResValues' as it is up-to-date.
+Resolve mutations for :terminal-emulator:generateDebugResources (Thread[#84,Execution worker Thread 3,5,main]) started.
+:terminal-emulator:generateDebugResources (Thread[#87,Execution worker Thread 6,5,main]) started.
+
+> Task :terminal-emulator:generateDebugResources UP-TO-DATE
+Caching disabled for task ':terminal-emulator:generateDebugResources' because:
+  Build cache is disabled
+Skipping task ':terminal-emulator:generateDebugResources' as it is up-to-date.
+Resolve mutations for :terminal-emulator:packageDebugResources (Thread[#87,Execution worker Thread 6,5,main]) started.
+:terminal-emulator:packageDebugResources (Thread[#87,Execution worker Thread 6,5,main]) started.
+
+> Task :terminal-emulator:packageDebugResources UP-TO-DATE
+Caching disabled for task ':terminal-emulator:packageDebugResources' because:
+  Build cache is disabled
+Skipping task ':terminal-emulator:packageDebugResources' as it is up-to-date.
+work action resolve packageDebugResources (project :terminal-emulator) (Thread[#87,Execution worker Thread 6,5,main]) started.
+Resolve mutations for :terminal-view:generateDebugResValues (Thread[#87,Execution worker Thread 6,5,main]) started.
+:terminal-view:generateDebugResValues (Thread[#87,Execution worker Thread 6,5,main]) started.
+
+> Task :terminal-view:generateDebugResValues UP-TO-DATE
+Caching disabled for task ':terminal-view:generateDebugResValues' because:
+  Build cache is disabled
+Skipping task ':terminal-view:generateDebugResValues' as it is up-to-date.
+Resolve mutations for :terminal-view:generateDebugResources (Thread[#81,included builds,5,main]) started.
+:terminal-view:generateDebugResources (Thread[#81,included builds,5,main]) started.
+
+> Task :terminal-view:generateDebugResources UP-TO-DATE
+Caching disabled for task ':terminal-view:generateDebugResources' because:
+  Build cache is disabled
+Skipping task ':terminal-view:generateDebugResources' as it is up-to-date.
+Resolve mutations for :terminal-view:packageDebugResources (Thread[#81,included builds,5,main]) started.
+:terminal-view:packageDebugResources (Thread[#81,included builds,5,main]) started.
+
+> Task :terminal-view:packageDebugResources UP-TO-DATE
+Caching disabled for task ':terminal-view:packageDebugResources' because:
+  Build cache is disabled
+Skipping task ':terminal-view:packageDebugResources' as it is up-to-date.
+work action resolve packageDebugResources (project :terminal-view) (Thread[#81,included builds,5,main]) started.
+Resolve mutations for :termux-shared:generateDebugResValues (Thread[#81,included builds,5,main]) started.
+:termux-shared:generateDebugResValues (Thread[#81,included builds,5,main]) started.
+
+> Task :termux-shared:generateDebugResValues UP-TO-DATE
+Caching disabled for task ':termux-shared:generateDebugResValues' because:
+  Build cache is disabled
+Skipping task ':termux-shared:generateDebugResValues' as it is up-to-date.
+Resolve mutations for :termux-shared:generateDebugResources (Thread[#81,included builds,5,main]) started.
+:termux-shared:generateDebugResources (Thread[#81,included builds,5,main]) started.
+
+> Task :termux-shared:generateDebugResources UP-TO-DATE
+Caching disabled for task ':termux-shared:generateDebugResources' because:
+  Build cache is disabled
+Skipping task ':termux-shared:generateDebugResources' as it is up-to-date.
+Resolve mutations for :termux-shared:packageDebugResources (Thread[#81,included builds,5,main]) started.
+:termux-shared:packageDebugResources (Thread[#88,Execution worker Thread 7,5,main]) started.
+
+> Task :termux-shared:packageDebugResources UP-TO-DATE
+Caching disabled for task ':termux-shared:packageDebugResources' because:
+  Build cache is disabled
+Skipping task ':termux-shared:packageDebugResources' as it is up-to-date.
+work action resolve packageDebugResources (project :termux-shared) (Thread[#88,Execution worker Thread 7,5,main]) started.
+Resolve mutations for :app:mapDebugSourceSetPaths (Thread[#88,Execution worker Thread 7,5,main]) started.
+:app:mapDebugSourceSetPaths (Thread[#88,Execution worker Thread 7,5,main]) started.
+
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+Caching disabled for task ':app:mapDebugSourceSetPaths' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:mapDebugSourceSetPaths' as it is up-to-date.
+Resolve mutations for :app:generateDebugResources (Thread[#88,Execution worker Thread 7,5,main]) started.
+:app:generateDebugResources (Thread[#88,Execution worker Thread 7,5,main]) started.
+
+> Task :app:generateDebugResources UP-TO-DATE
+Caching disabled for task ':app:generateDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:generateDebugResources' as it is up-to-date.
+Resolve mutations for :app:mergeDebugResources (Thread[#88,Execution worker Thread 7,5,main]) started.
+:app:mergeDebugResources (Thread[#88,Execution worker Thread 7,5,main]) started.
+
+> Task :app:mergeDebugResources UP-TO-DATE
+Caching disabled for task ':app:mergeDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:mergeDebugResources' as it is up-to-date.
+Resolve mutations for :app:packageDebugResources (Thread[#88,Execution worker Thread 7,5,main]) started.
+:app:packageDebugResources (Thread[#88,Execution worker Thread 7,5,main]) started.
+
+> Task :app:packageDebugResources UP-TO-DATE
+Caching disabled for task ':app:packageDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:packageDebugResources' as it is up-to-date.
+Resolve mutations for :app:parseDebugLocalResources (Thread[#88,Execution worker Thread 7,5,main]) started.
+:app:parseDebugLocalResources (Thread[#88,Execution worker Thread 7,5,main]) started.
+
+> Task :app:parseDebugLocalResources UP-TO-DATE
+Caching disabled for task ':app:parseDebugLocalResources' because:
+  Build cache is disabled
+Skipping task ':app:parseDebugLocalResources' as it is up-to-date.
+Resolve mutations for :app:createDebugCompatibleScreenManifests (Thread[#88,Execution worker Thread 7,5,main]) started.
+:app:createDebugCompatibleScreenManifests (Thread[#88,Execution worker Thread 7,5,main]) started.
+
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+Caching disabled for task ':app:createDebugCompatibleScreenManifests' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:createDebugCompatibleScreenManifests' as it is up-to-date.
+Resolve mutations for :app:extractDeepLinksDebug (Thread[#88,Execution worker Thread 7,5,main]) started.
+:app:extractDeepLinksDebug (Thread[#88,Execution worker Thread 7,5,main]) started.
+
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+Caching disabled for task ':app:extractDeepLinksDebug' because:
+  Build cache is disabled
+Skipping task ':app:extractDeepLinksDebug' as it is up-to-date.
+Resolve mutations for :terminal-emulator:extractDeepLinksDebug (Thread[#84,Execution worker Thread 3,5,main]) started.
+:terminal-emulator:extractDeepLinksDebug (Thread[#84,Execution worker Thread 3,5,main]) started.
+
+> Task :terminal-emulator:extractDeepLinksDebug UP-TO-DATE
+Caching disabled for task ':terminal-emulator:extractDeepLinksDebug' because:
+  Build cache is disabled
+Skipping task ':terminal-emulator:extractDeepLinksDebug' as it is up-to-date.
+work action resolve navigation.json (project :terminal-emulator) (Thread[#84,Execution worker Thread 3,5,main]) started.
+Resolve mutations for :terminal-emulator:processDebugManifest (Thread[#85,Execution worker Thread 4,5,main]) started.
+:terminal-emulator:processDebugManifest (Thread[#85,Execution worker Thread 4,5,main]) started.
+
+> Task :terminal-emulator:processDebugManifest UP-TO-DATE
+Caching disabled for task ':terminal-emulator:processDebugManifest' because:
+  Build cache is disabled
+Skipping task ':terminal-emulator:processDebugManifest' as it is up-to-date.
+work action resolve AndroidManifest.xml (project :terminal-emulator) (Thread[#85,Execution worker Thread 4,5,main]) started.
+Resolve mutations for :terminal-view:extractDeepLinksDebug (Thread[#85,Execution worker Thread 4,5,main]) started.
+:terminal-view:extractDeepLinksDebug (Thread[#85,Execution worker Thread 4,5,main]) started.
+
+> Task :terminal-view:extractDeepLinksDebug UP-TO-DATE
+Caching disabled for task ':terminal-view:extractDeepLinksDebug' because:
+  Build cache is disabled
+Skipping task ':terminal-view:extractDeepLinksDebug' as it is up-to-date.
+work action resolve navigation.json (project :terminal-view) (Thread[#85,Execution worker Thread 4,5,main]) started.
+Resolve mutations for :terminal-view:processDebugManifest (Thread[#85,Execution worker Thread 4,5,main]) started.
+:terminal-view:processDebugManifest (Thread[#85,Execution worker Thread 4,5,main]) started.
+
+> Task :terminal-view:processDebugManifest UP-TO-DATE
+Caching disabled for task ':terminal-view:processDebugManifest' because:
+  Build cache is disabled
+Skipping task ':terminal-view:processDebugManifest' as it is up-to-date.
+work action resolve AndroidManifest.xml (project :terminal-view) (Thread[#85,Execution worker Thread 4,5,main]) started.
+Resolve mutations for :termux-shared:extractDeepLinksDebug (Thread[#85,Execution worker Thread 4,5,main]) started.
+:termux-shared:extractDeepLinksDebug (Thread[#85,Execution worker Thread 4,5,main]) started.
+
+> Task :termux-shared:extractDeepLinksDebug UP-TO-DATE
+Caching disabled for task ':termux-shared:extractDeepLinksDebug' because:
+  Build cache is disabled
+Skipping task ':termux-shared:extractDeepLinksDebug' as it is up-to-date.
+work action resolve navigation.json (project :termux-shared) (Thread[#85,Execution worker Thread 4,5,main]) started.
+Resolve mutations for :termux-shared:processDebugManifest (Thread[#85,Execution worker Thread 4,5,main]) started.
+:termux-shared:processDebugManifest (Thread[#85,Execution worker Thread 4,5,main]) started.
+
+> Task :termux-shared:processDebugManifest UP-TO-DATE
+Caching disabled for task ':termux-shared:processDebugManifest' because:
+  Build cache is disabled
+Skipping task ':termux-shared:processDebugManifest' as it is up-to-date.
+work action resolve AndroidManifest.xml (project :termux-shared) (Thread[#85,Execution worker Thread 4,5,main]) started.
+Resolve mutations for :app:processDebugMainManifest (Thread[#85,Execution worker Thread 4,5,main]) started.
+:app:processDebugMainManifest (Thread[#83,Execution worker Thread 2,5,main]) started.
+
+> Task :app:processDebugMainManifest UP-TO-DATE
+Caching disabled for task ':app:processDebugMainManifest' because:
+  Build cache is disabled
+Skipping task ':app:processDebugMainManifest' as it is up-to-date.
+Resolve mutations for :app:processDebugManifest (Thread[#83,Execution worker Thread 2,5,main]) started.
+:app:processDebugManifest (Thread[#83,Execution worker Thread 2,5,main]) started.
+
+> Task :app:processDebugManifest UP-TO-DATE
+Caching disabled for task ':app:processDebugManifest' because:
+  Build cache is disabled
+Skipping task ':app:processDebugManifest' as it is up-to-date.
+Resolve mutations for :app:processDebugManifestForPackage (Thread[#83,Execution worker Thread 2,5,main]) started.
+:app:processDebugManifestForPackage (Thread[#83,Execution worker Thread 2,5,main]) started.
+
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+Custom actions are attached to task ':app:processDebugManifestForPackage'.
+Caching disabled for task ':app:processDebugManifestForPackage' because:
+  Build cache is disabled
+Skipping task ':app:processDebugManifestForPackage' as it is up-to-date.
+Resolve mutations for :terminal-emulator:compileDebugLibraryResources (Thread[#83,Execution worker Thread 2,5,main]) started.
+:terminal-emulator:compileDebugLibraryResources (Thread[#84,Execution worker Thread 3,5,main]) started.
+
+> Task :terminal-emulator:compileDebugLibraryResources UP-TO-DATE
+Caching disabled for task ':terminal-emulator:compileDebugLibraryResources' because:
+  Build cache is disabled
+Skipping task ':terminal-emulator:compileDebugLibraryResources' as it is up-to-date.
+work action resolve out (project :terminal-emulator) (Thread[#84,Execution worker Thread 3,5,main]) started.
+Resolve mutations for :terminal-emulator:parseDebugLocalResources (Thread[#86,Execution worker Thread 5,5,main]) started.
+:terminal-emulator:parseDebugLocalResources (Thread[#86,Execution worker Thread 5,5,main]) started.
+
+> Task :terminal-emulator:parseDebugLocalResources UP-TO-DATE
+Caching disabled for task ':terminal-emulator:parseDebugLocalResources' because:
+  Build cache is disabled
+Skipping task ':terminal-emulator:parseDebugLocalResources' as it is up-to-date.
+Resolve mutations for :terminal-emulator:generateDebugRFile (Thread[#86,Execution worker Thread 5,5,main]) started.
+:terminal-emulator:generateDebugRFile (Thread[#86,Execution worker Thread 5,5,main]) started.
+
+> Task :terminal-emulator:generateDebugRFile UP-TO-DATE
+Caching disabled for task ':terminal-emulator:generateDebugRFile' because:
+  Build cache is disabled
+Skipping task ':terminal-emulator:generateDebugRFile' as it is up-to-date.
+work action resolve package-aware-r.txt (project :terminal-emulator) (Thread[#87,Execution worker Thread 6,5,main]) started.
+Resolve mutations for :terminal-view:compileDebugLibraryResources (Thread[#87,Execution worker Thread 6,5,main]) started.
+:terminal-view:compileDebugLibraryResources (Thread[#87,Execution worker Thread 6,5,main]) started.
+
+> Task :terminal-view:compileDebugLibraryResources UP-TO-DATE
+Caching disabled for task ':terminal-view:compileDebugLibraryResources' because:
+  Build cache is disabled
+Skipping task ':terminal-view:compileDebugLibraryResources' as it is up-to-date.
+work action resolve out (project :terminal-view) (Thread[#87,Execution worker Thread 6,5,main]) started.
+Resolve mutations for :terminal-view:parseDebugLocalResources (Thread[#87,Execution worker Thread 6,5,main]) started.
+:terminal-view:parseDebugLocalResources (Thread[#87,Execution worker Thread 6,5,main]) started.
+
+> Task :terminal-view:parseDebugLocalResources UP-TO-DATE
+Caching disabled for task ':terminal-view:parseDebugLocalResources' because:
+  Build cache is disabled
+Skipping task ':terminal-view:parseDebugLocalResources' as it is up-to-date.
+Resolve mutations for :terminal-view:generateDebugRFile (Thread[#87,Execution worker Thread 6,5,main]) started.
+:terminal-view:generateDebugRFile (Thread[#87,Execution worker Thread 6,5,main]) started.
+
+> Task :terminal-view:generateDebugRFile UP-TO-DATE
+Caching disabled for task ':terminal-view:generateDebugRFile' because:
+  Build cache is disabled
+Skipping task ':terminal-view:generateDebugRFile' as it is up-to-date.
+work action resolve package-aware-r.txt (project :terminal-view) (Thread[#87,Execution worker Thread 6,5,main]) started.
+Resolve mutations for :termux-shared:compileDebugLibraryResources (Thread[#87,Execution worker Thread 6,5,main]) started.
+:termux-shared:compileDebugLibraryResources (Thread[#85,Execution worker Thread 4,5,main]) started.
+
+> Task :termux-shared:compileDebugLibraryResources UP-TO-DATE
+Caching disabled for task ':termux-shared:compileDebugLibraryResources' because:
+  Build cache is disabled
+Skipping task ':termux-shared:compileDebugLibraryResources' as it is up-to-date.
+work action resolve out (project :termux-shared) (Thread[#87,Execution worker Thread 6,5,main]) started.
+Resolve mutations for :termux-shared:parseDebugLocalResources (Thread[#87,Execution worker Thread 6,5,main]) started.
+:termux-shared:parseDebugLocalResources (Thread[#87,Execution worker Thread 6,5,main]) started.
+
+> Task :termux-shared:parseDebugLocalResources UP-TO-DATE
+Caching disabled for task ':termux-shared:parseDebugLocalResources' because:
+  Build cache is disabled
+Skipping task ':termux-shared:parseDebugLocalResources' as it is up-to-date.
+Resolve mutations for :termux-shared:generateDebugRFile (Thread[#86,Execution worker Thread 5,5,main]) started.
+:termux-shared:generateDebugRFile (Thread[#86,Execution worker Thread 5,5,main]) started.
+
+> Task :termux-shared:generateDebugRFile UP-TO-DATE
+Caching disabled for task ':termux-shared:generateDebugRFile' because:
+  Build cache is disabled
+Skipping task ':termux-shared:generateDebugRFile' as it is up-to-date.
+work action resolve package-aware-r.txt (project :termux-shared) (Thread[#87,Execution worker Thread 6,5,main]) started.
+Resolve mutations for :app:processDebugResources (Thread[#87,Execution worker Thread 6,5,main]) started.
+:app:processDebugResources (Thread[#87,Execution worker Thread 6,5,main]) started.
+
+> Task :app:processDebugResources UP-TO-DATE
+Caching disabled for task ':app:processDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:processDebugResources' as it is up-to-date.
+Resolve mutations for :terminal-emulator:javaPreCompileDebug (Thread[#87,Execution worker Thread 6,5,main]) started.
+:terminal-emulator:javaPreCompileDebug (Thread[#87,Execution worker Thread 6,5,main]) started.
+
+> Task :terminal-emulator:javaPreCompileDebug UP-TO-DATE
+Caching disabled for task ':terminal-emulator:javaPreCompileDebug' because:
+  Build cache is disabled
+Skipping task ':terminal-emulator:javaPreCompileDebug' as it is up-to-date.
+Resolve mutations for :terminal-emulator:compileDebugJavaWithJavac (Thread[#87,Execution worker Thread 6,5,main]) started.
+:terminal-emulator:compileDebugJavaWithJavac (Thread[#87,Execution worker Thread 6,5,main]) started.
+
+> Task :terminal-emulator:compileDebugJavaWithJavac UP-TO-DATE
+Custom actions are attached to task ':terminal-emulator:compileDebugJavaWithJavac'.
+Caching disabled for task ':terminal-emulator:compileDebugJavaWithJavac' because:
+  Build cache is disabled
+Skipping task ':terminal-emulator:compileDebugJavaWithJavac' as it is up-to-date.
+Resolve mutations for :terminal-emulator:bundleLibCompileToJarDebug (Thread[#87,Execution worker Thread 6,5,main]) started.
+:terminal-emulator:bundleLibCompileToJarDebug (Thread[#87,Execution worker Thread 6,5,main]) started.
+
+> Task :terminal-emulator:bundleLibCompileToJarDebug UP-TO-DATE
+Caching disabled for task ':terminal-emulator:bundleLibCompileToJarDebug' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':terminal-emulator:bundleLibCompileToJarDebug' as it is up-to-date.
+work action resolve classes.jar (project :terminal-emulator) (Thread[#87,Execution worker Thread 6,5,main]) started.
+Resolve mutations for :terminal-view:javaPreCompileDebug (Thread[#87,Execution worker Thread 6,5,main]) started.
+:terminal-view:javaPreCompileDebug (Thread[#87,Execution worker Thread 6,5,main]) started.
+
+> Task :terminal-view:javaPreCompileDebug UP-TO-DATE
+Caching disabled for task ':terminal-view:javaPreCompileDebug' because:
+  Build cache is disabled
+Skipping task ':terminal-view:javaPreCompileDebug' as it is up-to-date.
+Resolve mutations for :terminal-view:compileDebugJavaWithJavac (Thread[#87,Execution worker Thread 6,5,main]) started.
+:terminal-view:compileDebugJavaWithJavac (Thread[#87,Execution worker Thread 6,5,main]) started.
+
+> Task :terminal-view:compileDebugJavaWithJavac UP-TO-DATE
+Custom actions are attached to task ':terminal-view:compileDebugJavaWithJavac'.
+Caching disabled for task ':terminal-view:compileDebugJavaWithJavac' because:
+  Build cache is disabled
+Skipping task ':terminal-view:compileDebugJavaWithJavac' as it is up-to-date.
+Resolve mutations for :terminal-view:bundleLibCompileToJarDebug (Thread[#87,Execution worker Thread 6,5,main]) started.
+:terminal-view:bundleLibCompileToJarDebug (Thread[#87,Execution worker Thread 6,5,main]) started.
+
+> Task :terminal-view:bundleLibCompileToJarDebug UP-TO-DATE
+Caching disabled for task ':terminal-view:bundleLibCompileToJarDebug' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':terminal-view:bundleLibCompileToJarDebug' as it is up-to-date.
+work action resolve classes.jar (project :terminal-view) (Thread[#87,Execution worker Thread 6,5,main]) started.
+Resolve mutations for :termux-shared:javaPreCompileDebug (Thread[#87,Execution worker Thread 6,5,main]) started.
+:termux-shared:javaPreCompileDebug (Thread[#87,Execution worker Thread 6,5,main]) started.
+
+> Task :termux-shared:javaPreCompileDebug UP-TO-DATE
+Caching disabled for task ':termux-shared:javaPreCompileDebug' because:
+  Build cache is disabled
+Skipping task ':termux-shared:javaPreCompileDebug' as it is up-to-date.
+Resolve mutations for :termux-shared:compileDebugJavaWithJavac (Thread[#87,Execution worker Thread 6,5,main]) started.
+:termux-shared:compileDebugJavaWithJavac (Thread[#87,Execution worker Thread 6,5,main]) started.
+
+> Task :termux-shared:compileDebugJavaWithJavac UP-TO-DATE
+Custom actions are attached to task ':termux-shared:compileDebugJavaWithJavac'.
+Caching disabled for task ':termux-shared:compileDebugJavaWithJavac' because:
+  Build cache is disabled
+Skipping task ':termux-shared:compileDebugJavaWithJavac' as it is up-to-date.
+Resolve mutations for :termux-shared:bundleLibCompileToJarDebug (Thread[#87,Execution worker Thread 6,5,main]) started.
+:termux-shared:bundleLibCompileToJarDebug (Thread[#87,Execution worker Thread 6,5,main]) started.
+
+> Task :termux-shared:bundleLibCompileToJarDebug UP-TO-DATE
+Caching disabled for task ':termux-shared:bundleLibCompileToJarDebug' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':termux-shared:bundleLibCompileToJarDebug' as it is up-to-date.
+work action resolve classes.jar (project :termux-shared) (Thread[#87,Execution worker Thread 6,5,main]) started.
+Resolve mutations for :app:compileDebugJavaWithJavac (Thread[#87,Execution worker Thread 6,5,main]) started.
+:app:compileDebugJavaWithJavac (Thread[#87,Execution worker Thread 6,5,main]) started.
+
+> Task :app:compileDebugJavaWithJavac UP-TO-DATE
+Custom actions are attached to task ':app:compileDebugJavaWithJavac'.
+Caching disabled for task ':app:compileDebugJavaWithJavac' because:
+  Build cache is disabled
+Skipping task ':app:compileDebugJavaWithJavac' as it is up-to-date.
+Resolve mutations for :app:mergeDebugShaders (Thread[#87,Execution worker Thread 6,5,main]) started.
+:app:mergeDebugShaders (Thread[#87,Execution worker Thread 6,5,main]) started.
+
+> Task :app:mergeDebugShaders UP-TO-DATE
+Caching disabled for task ':app:mergeDebugShaders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':app:mergeDebugShaders' as it is up-to-date.
+Resolve mutations for :app:compileDebugShaders (Thread[#87,Execution worker Thread 6,5,main]) started.
+:app:compileDebugShaders (Thread[#87,Execution worker Thread 6,5,main]) started.
+
+> Task :app:compileDebugShaders NO-SOURCE
+Skipping task ':app:compileDebugShaders' as it has no source files and no previous output files.
+Resolve mutations for :app:generateDebugAssets (Thread[#87,Execution worker Thread 6,5,main]) started.
+:app:generateDebugAssets (Thread[#87,Execution worker Thread 6,5,main]) started.
+
+> Task :app:generateDebugAssets UP-TO-DATE
+Skipping task ':app:generateDebugAssets' as it has no actions.
+Resolve mutations for :terminal-emulator:mergeDebugShaders (Thread[#87,Execution worker Thread 6,5,main]) started.
+:terminal-emulator:mergeDebugShaders (Thread[#87,Execution worker Thread 6,5,main]) started.
+
+> Task :terminal-emulator:mergeDebugShaders UP-TO-DATE
+Caching disabled for task ':terminal-emulator:mergeDebugShaders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':terminal-emulator:mergeDebugShaders' as it is up-to-date.
+Resolve mutations for :terminal-emulator:compileDebugShaders (Thread[#87,Execution worker Thread 6,5,main]) started.
+:terminal-emulator:compileDebugShaders (Thread[#87,Execution worker Thread 6,5,main]) started.
+
+> Task :terminal-emulator:compileDebugShaders NO-SOURCE
+Skipping task ':terminal-emulator:compileDebugShaders' as it has no source files and no previous output files.
+Resolve mutations for :terminal-emulator:generateDebugAssets (Thread[#87,Execution worker Thread 6,5,main]) started.
+:terminal-emulator:generateDebugAssets (Thread[#87,Execution worker Thread 6,5,main]) started.
+
+> Task :terminal-emulator:generateDebugAssets UP-TO-DATE
+Skipping task ':terminal-emulator:generateDebugAssets' as it has no actions.
+Resolve mutations for :terminal-emulator:mergeDebugAssets (Thread[#86,Execution worker Thread 5,5,main]) started.
+:terminal-emulator:mergeDebugAssets (Thread[#86,Execution worker Thread 5,5,main]) started.
+
+> Task :terminal-emulator:mergeDebugAssets UP-TO-DATE
+Caching disabled for task ':terminal-emulator:mergeDebugAssets' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':terminal-emulator:mergeDebugAssets' as it is up-to-date.
+work action resolve mergeDebugAssets (project :terminal-emulator) (Thread[#86,Execution worker Thread 5,5,main]) started.
+Resolve mutations for :terminal-view:mergeDebugShaders (Thread[#86,Execution worker Thread 5,5,main]) started.
+:terminal-view:mergeDebugShaders (Thread[#86,Execution worker Thread 5,5,main]) started.
+
+> Task :terminal-view:mergeDebugShaders UP-TO-DATE
+Caching disabled for task ':terminal-view:mergeDebugShaders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':terminal-view:mergeDebugShaders' as it is up-to-date.
+Resolve mutations for :terminal-view:compileDebugShaders (Thread[#86,Execution worker Thread 5,5,main]) started.
+:terminal-view:compileDebugShaders (Thread[#86,Execution worker Thread 5,5,main]) started.
+
+> Task :terminal-view:compileDebugShaders NO-SOURCE
+Skipping task ':terminal-view:compileDebugShaders' as it has no source files and no previous output files.
+Resolve mutations for :terminal-view:generateDebugAssets (Thread[#86,Execution worker Thread 5,5,main]) started.
+:terminal-view:generateDebugAssets (Thread[#86,Execution worker Thread 5,5,main]) started.
+
+> Task :terminal-view:generateDebugAssets UP-TO-DATE
+Skipping task ':terminal-view:generateDebugAssets' as it has no actions.
+Resolve mutations for :terminal-view:mergeDebugAssets (Thread[#86,Execution worker Thread 5,5,main]) started.
+:terminal-view:mergeDebugAssets (Thread[#86,Execution worker Thread 5,5,main]) started.
+
+> Task :terminal-view:mergeDebugAssets UP-TO-DATE
+Caching disabled for task ':terminal-view:mergeDebugAssets' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':terminal-view:mergeDebugAssets' as it is up-to-date.
+work action resolve mergeDebugAssets (project :terminal-view) (Thread[#86,Execution worker Thread 5,5,main]) started.
+Resolve mutations for :termux-shared:mergeDebugShaders (Thread[#86,Execution worker Thread 5,5,main]) started.
+:termux-shared:mergeDebugShaders (Thread[#86,Execution worker Thread 5,5,main]) started.
+
+> Task :termux-shared:mergeDebugShaders UP-TO-DATE
+Caching disabled for task ':termux-shared:mergeDebugShaders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':termux-shared:mergeDebugShaders' as it is up-to-date.
+Resolve mutations for :termux-shared:compileDebugShaders (Thread[#86,Execution worker Thread 5,5,main]) started.
+:termux-shared:compileDebugShaders (Thread[#84,Execution worker Thread 3,5,main]) started.
+
+> Task :termux-shared:compileDebugShaders NO-SOURCE
+Skipping task ':termux-shared:compileDebugShaders' as it has no source files and no previous output files.
+Resolve mutations for :termux-shared:generateDebugAssets (Thread[#84,Execution worker Thread 3,5,main]) started.
+:termux-shared:generateDebugAssets (Thread[#84,Execution worker Thread 3,5,main]) started.
+
+> Task :termux-shared:generateDebugAssets UP-TO-DATE
+Skipping task ':termux-shared:generateDebugAssets' as it has no actions.
+Resolve mutations for :termux-shared:mergeDebugAssets (Thread[#84,Execution worker Thread 3,5,main]) started.
+:termux-shared:mergeDebugAssets (Thread[#86,Execution worker Thread 5,5,main]) started.
+
+> Task :termux-shared:mergeDebugAssets UP-TO-DATE
+Caching disabled for task ':termux-shared:mergeDebugAssets' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':termux-shared:mergeDebugAssets' as it is up-to-date.
+work action resolve mergeDebugAssets (project :termux-shared) (Thread[#86,Execution worker Thread 5,5,main]) started.
+Resolve mutations for :app:mergeDebugAssets (Thread[#86,Execution worker Thread 5,5,main]) started.
+:app:mergeDebugAssets (Thread[#86,Execution worker Thread 5,5,main]) started.
+
+> Task :app:mergeDebugAssets UP-TO-DATE
+Caching disabled for task ':app:mergeDebugAssets' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':app:mergeDebugAssets' as it is up-to-date.
+Resolve mutations for :app:compressDebugAssets (Thread[#86,Execution worker Thread 5,5,main]) started.
+:app:compressDebugAssets (Thread[#86,Execution worker Thread 5,5,main]) started.
+
+> Task :app:compressDebugAssets UP-TO-DATE
+Caching disabled for task ':app:compressDebugAssets' because:
+  Build cache is disabled
+Skipping task ':app:compressDebugAssets' as it is up-to-date.
+Resolve mutations for :app:l8DexDesugarLibDebug (Thread[#86,Execution worker Thread 5,5,main]) started.
+:app:l8DexDesugarLibDebug (Thread[#86,Execution worker Thread 5,5,main]) started.
+
+> Task :app:l8DexDesugarLibDebug UP-TO-DATE
+Caching disabled for task ':app:l8DexDesugarLibDebug' because:
+  Build cache is disabled
+Skipping task ':app:l8DexDesugarLibDebug' as it is up-to-date.
+Resolve mutations for :app:processDebugJavaRes (Thread[#86,Execution worker Thread 5,5,main]) started.
+:app:processDebugJavaRes (Thread[#86,Execution worker Thread 5,5,main]) started.
+
+> Task :app:processDebugJavaRes NO-SOURCE
+file or directory '/data/data/com.termux/files/home/termux-app/app/src/main/resources', not found
+file or directory '/data/data/com.termux/files/home/termux-app/app/src/debug/resources', not found
+Skipping task ':app:processDebugJavaRes' as it has no source files and no previous output files.
+Resolve mutations for :terminal-emulator:processDebugJavaRes (Thread[#86,Execution worker Thread 5,5,main]) started.
+:terminal-emulator:processDebugJavaRes (Thread[#86,Execution worker Thread 5,5,main]) started.
+
+> Task :terminal-emulator:processDebugJavaRes NO-SOURCE
+file or directory '/data/data/com.termux/files/home/termux-app/terminal-emulator/src/main/resources', not found
+file or directory '/data/data/com.termux/files/home/termux-app/terminal-emulator/src/debug/resources', not found
+Skipping task ':terminal-emulator:processDebugJavaRes' as it has no source files and no previous output files.
+work action resolve out (project :terminal-emulator) (Thread[#86,Execution worker Thread 5,5,main]) started.
+Resolve mutations for :terminal-view:processDebugJavaRes (Thread[#86,Execution worker Thread 5,5,main]) started.
+:terminal-view:processDebugJavaRes (Thread[#86,Execution worker Thread 5,5,main]) started.
+
+> Task :terminal-view:processDebugJavaRes NO-SOURCE
+file or directory '/data/data/com.termux/files/home/termux-app/terminal-view/src/main/resources', not found
+file or directory '/data/data/com.termux/files/home/termux-app/terminal-view/src/debug/resources', not found
+Skipping task ':terminal-view:processDebugJavaRes' as it has no source files and no previous output files.
+work action resolve out (project :terminal-view) (Thread[#86,Execution worker Thread 5,5,main]) started.
+Resolve mutations for :termux-shared:processDebugJavaRes (Thread[#86,Execution worker Thread 5,5,main]) started.
+:termux-shared:processDebugJavaRes (Thread[#86,Execution worker Thread 5,5,main]) started.
+
+> Task :termux-shared:processDebugJavaRes NO-SOURCE
+file or directory '/data/data/com.termux/files/home/termux-app/termux-shared/src/main/resources', not found
+file or directory '/data/data/com.termux/files/home/termux-app/termux-shared/src/debug/resources', not found
+Skipping task ':termux-shared:processDebugJavaRes' as it has no source files and no previous output files.
+work action resolve out (project :termux-shared) (Thread[#86,Execution worker Thread 5,5,main]) started.
+Resolve mutations for :app:mergeDebugJavaResource (Thread[#86,Execution worker Thread 5,5,main]) started.
+:app:mergeDebugJavaResource (Thread[#86,Execution worker Thread 5,5,main]) started.
+
+> Task :app:mergeDebugJavaResource UP-TO-DATE
+Caching disabled for task ':app:mergeDebugJavaResource' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:mergeDebugJavaResource' as it is up-to-date.
+Resolve mutations for :app:checkDebugDuplicateClasses (Thread[#86,Execution worker Thread 5,5,main]) started.
+:app:checkDebugDuplicateClasses (Thread[#86,Execution worker Thread 5,5,main]) started.
+
+> Task :app:checkDebugDuplicateClasses UP-TO-DATE
+Caching disabled for task ':app:checkDebugDuplicateClasses' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:checkDebugDuplicateClasses' as it is up-to-date.
+Resolve mutations for :app:desugarDebugFileDependencies (Thread[#81,included builds,5,main]) started.
+:app:desugarDebugFileDependencies (Thread[#81,included builds,5,main]) started.
+
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+Caching disabled for task ':app:desugarDebugFileDependencies' because:
+  Build cache is disabled
+Skipping task ':app:desugarDebugFileDependencies' as it is up-to-date.
+Resolve mutations for :app:mergeExtDexDebug (Thread[#81,included builds,5,main]) started.
+:app:mergeExtDexDebug (Thread[#81,included builds,5,main]) started.
+
+> Task :app:mergeExtDexDebug UP-TO-DATE
+Caching disabled for task ':app:mergeExtDexDebug' because:
+  Build cache is disabled
+Skipping task ':app:mergeExtDexDebug' as it is up-to-date.
+Resolve mutations for :termux-shared:bundleLibRuntimeToJarDebug (Thread[#81,included builds,5,main]) started.
+:termux-shared:bundleLibRuntimeToJarDebug (Thread[#81,included builds,5,main]) started.
+
+> Task :termux-shared:bundleLibRuntimeToJarDebug UP-TO-DATE
+Caching disabled for task ':termux-shared:bundleLibRuntimeToJarDebug' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':termux-shared:bundleLibRuntimeToJarDebug' as it is up-to-date.
+work action resolve classes.jar (project :termux-shared) (Thread[#81,included builds,5,main]) started.
+Resolve mutations for :terminal-emulator:bundleLibRuntimeToJarDebug (Thread[#81,included builds,5,main]) started.
+:terminal-emulator:bundleLibRuntimeToJarDebug (Thread[#81,included builds,5,main]) started.
+
+> Task :terminal-emulator:bundleLibRuntimeToJarDebug UP-TO-DATE
+Caching disabled for task ':terminal-emulator:bundleLibRuntimeToJarDebug' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':terminal-emulator:bundleLibRuntimeToJarDebug' as it is up-to-date.
+work action resolve classes.jar (project :terminal-emulator) (Thread[#81,included builds,5,main]) started.
+work action org.gradle.api.internal.artifacts.transform.DefaultTransformUpstreamDependenciesResolver$FinalizeTransformDependenciesFromSelectedArtifacts$CalculateFinalDependencies@7333fb8 (Thread[#81,included builds,5,main]) started.
+DexingWithClasspathTransform (Thread[#85,Execution worker Thread 4,5,main]) started.
+work action Dependencies for project :terminal-view {artifactType=android-classes-jar, dexing-component-attributes=ComponentSpecificParameters(minSdkVersion=21, debuggable=true, enableCoreLibraryDesugaring=true, enableGlobalSynthetics=false, enableApiModeling=false, dependenciesClassesAreInstrumented=false, asmTransformComponent=null, useJacocoTransformInstrumentation=false, enableDesugaring=true, needsClasspath=true, useFullClasspath=false, componentIfUsingFullClasspath=null)} (Thread[#81,included builds,5,main]) started.
+Resolve mutations for :terminal-view:bundleLibRuntimeToJarDebug (Thread[#83,Execution worker Thread 2,5,main]) started.
+:terminal-view:bundleLibRuntimeToJarDebug (Thread[#83,Execution worker Thread 2,5,main]) started.
+
+> Task :terminal-view:bundleLibRuntimeToJarDebug UP-TO-DATE
+Caching disabled for task ':terminal-view:bundleLibRuntimeToJarDebug' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':terminal-view:bundleLibRuntimeToJarDebug' as it is up-to-date.
+work action resolve classes.jar (project :terminal-view) (Thread[#83,Execution worker Thread 2,5,main]) started.
+work action org.gradle.api.internal.artifacts.transform.DefaultTransformUpstreamDependenciesResolver$FinalizeTransformDependenciesFromSelectedArtifacts$CalculateFinalDependencies@5188bb5f (Thread[#87,Execution worker Thread 6,5,main]) started.
+DexingWithClasspathTransform (Thread[#86,Execution worker Thread 5,5,main]) started.
+work action Dependencies for project :termux-shared {artifactType=android-classes-jar, dexing-component-attributes=ComponentSpecificParameters(minSdkVersion=21, debuggable=true, enableCoreLibraryDesugaring=true, enableGlobalSynthetics=false, enableApiModeling=false, dependenciesClassesAreInstrumented=false, asmTransformComponent=null, useJacocoTransformInstrumentation=false, enableDesugaring=true, needsClasspath=true, useFullClasspath=false, componentIfUsingFullClasspath=null)} (Thread[#87,Execution worker Thread 6,5,main]) started.
+DexingWithClasspathTransform (Thread[#87,Execution worker Thread 6,5,main]) started.
+Resolve mutations for :app:dexBuilderDebug (Thread[#83,Execution worker Thread 2,5,main]) started.
+:app:dexBuilderDebug (Thread[#83,Execution worker Thread 2,5,main]) started.
+
+> Transform classes.jar (project :terminal-emulator) with DexingWithClasspathTransform
+Caching disabled for DexingWithClasspathTransform: /data/data/com.termux/files/home/termux-app/terminal-emulator/build/intermediates/runtime_library_classes_jar/debug/bundleLibRuntimeToJarDebug/classes.jar because:
+  Build cache is disabled
+DexingWithClasspathTransform: /data/data/com.termux/files/home/termux-app/terminal-emulator/build/intermediates/runtime_library_classes_jar/debug/bundleLibRuntimeToJarDebug/classes.jar is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental DexingWithClasspathTransform: /data/data/com.termux/files/home/termux-app/terminal-emulator/build/intermediates/runtime_library_classes_jar/debug/bundleLibRuntimeToJarDebug/classes.jar.
+Running dexing transform non-incrementally for '/data/data/com.termux/files/home/termux-app/terminal-emulator/build/intermediates/runtime_library_classes_jar/debug/bundleLibRuntimeToJarDebug/classes.jar'
+
+> Transform classes.jar (project :terminal-view) with DexingWithClasspathTransform
+Caching disabled for DexingWithClasspathTransform: /data/data/com.termux/files/home/termux-app/terminal-view/build/intermediates/runtime_library_classes_jar/debug/bundleLibRuntimeToJarDebug/classes.jar because:
+  Build cache is disabled
+DexingWithClasspathTransform: /data/data/com.termux/files/home/termux-app/terminal-view/build/intermediates/runtime_library_classes_jar/debug/bundleLibRuntimeToJarDebug/classes.jar is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental DexingWithClasspathTransform: /data/data/com.termux/files/home/termux-app/terminal-view/build/intermediates/runtime_library_classes_jar/debug/bundleLibRuntimeToJarDebug/classes.jar.
+Running dexing transform non-incrementally for '/data/data/com.termux/files/home/termux-app/terminal-view/build/intermediates/runtime_library_classes_jar/debug/bundleLibRuntimeToJarDebug/classes.jar'
+
+> Transform classes.jar (project :termux-shared) with DexingWithClasspathTransform
+Caching disabled for DexingWithClasspathTransform: /data/data/com.termux/files/home/termux-app/termux-shared/build/intermediates/runtime_library_classes_jar/debug/bundleLibRuntimeToJarDebug/classes.jar because:
+  Build cache is disabled
+DexingWithClasspathTransform: /data/data/com.termux/files/home/termux-app/termux-shared/build/intermediates/runtime_library_classes_jar/debug/bundleLibRuntimeToJarDebug/classes.jar is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental DexingWithClasspathTransform: /data/data/com.termux/files/home/termux-app/termux-shared/build/intermediates/runtime_library_classes_jar/debug/bundleLibRuntimeToJarDebug/classes.jar.
+Running dexing transform non-incrementally for '/data/data/com.termux/files/home/termux-app/termux-shared/build/intermediates/runtime_library_classes_jar/debug/bundleLibRuntimeToJarDebug/classes.jar'
+
+> Task :app:dexBuilderDebug
+Caching disabled for task ':app:dexBuilderDebug' because:
+  Build cache is disabled
+Task ':app:dexBuilderDebug' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':app:dexBuilderDebug'.
+Dex builder is incremental : false 
+Processing input /data/data/com.termux/files/home/termux-app/app/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes
+Dexing /data/data/com.termux/files/home/termux-app/app/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes
+Processing input /data/data/com.termux/files/home/termux-app/app/build/intermediates/compile_and_runtime_not_namespaced_r_class_jar/debug/processDebugResources/R.jar
+Dexing /data/data/com.termux/files/home/termux-app/app/build/intermediates/compile_and_runtime_not_namespaced_r_class_jar/debug/processDebugResources/R.jar
+Dexing '/data/data/com.termux/files/home/termux-app/app/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes' to '/data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out'
+Dexing '/data/data/com.termux/files/home/termux-app/app/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes' to '/data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out'
+Dexing '/data/data/com.termux/files/home/termux-app/app/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes' to '/data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out'
+Dexing '/data/data/com.termux/files/home/termux-app/app/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes' to '/data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out'
+Dexing '/data/data/com.termux/files/home/termux-app/app/build/intermediates/compile_and_runtime_not_namespaced_r_class_jar/debug/processDebugResources/R.jar' to '/data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out/135e84efd067f55d14a73efc4295421a42c4fa35eee8882e895c8b33a4489443_3.jar'
+Dexing '/data/data/com.termux/files/home/termux-app/app/build/intermediates/compile_and_runtime_not_namespaced_r_class_jar/debug/processDebugResources/R.jar' to '/data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out/135e84efd067f55d14a73efc4295421a42c4fa35eee8882e895c8b33a4489443_0.jar'
+Dexing '/data/data/com.termux/files/home/termux-app/app/build/intermediates/compile_and_runtime_not_namespaced_r_class_jar/debug/processDebugResources/R.jar' to '/data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out/135e84efd067f55d14a73efc4295421a42c4fa35eee8882e895c8b33a4489443_1.jar'
+Dexing '/data/data/com.termux/files/home/termux-app/app/build/intermediates/compile_and_runtime_not_namespaced_r_class_jar/debug/processDebugResources/R.jar' to '/data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out/135e84efd067f55d14a73efc4295421a42c4fa35eee8882e895c8b33a4489443_2.jar'
+Done with all dex archive conversions
+Resolve mutations for :app:mergeProjectDexDebug (Thread[#83,Execution worker Thread 2,5,main]) started.
+:app:mergeProjectDexDebug (Thread[#83,Execution worker Thread 2,5,main]) started.
+Resolve mutations for :app:configureNdkBuildDebug[arm64-v8a] (Thread[#88,Execution worker Thread 7,5,main]) started.
+:app:configureNdkBuildDebug[arm64-v8a] (Thread[#85,Execution worker Thread 4,5,main]) started.
+
+> Task :app:configureNdkBuildDebug[arm64-v8a] FAILED
+Caching disabled for task ':app:configureNdkBuildDebug[arm64-v8a]' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:configureNdkBuildDebug[arm64-v8a]' is not up-to-date because:
+  Task.upToDateWhen is false.
+C/C++: /data/data/com.termux/files/home/termux-app/app/src/main/cpp/Android.mk debug|arm64-v8a : Start JSON generation. Platform version: 21 min SDK version: arm64-v8a
+C/C++: /data/data/com.termux/files/home/termux-app/app/src/main/cpp/Android.mk debug|arm64-v8a : rebuilding JSON /data/data/com.termux/files/home/termux-app/app/build/.cxx/Debug/316i3u41/arm64-v8a/android_gradle_build.json due to:
+C/C++: /data/data/com.termux/files/home/termux-app/app/src/main/cpp/Android.mk debug|arm64-v8a : - no fingerprint file, will remove stale configuration folder
+C/C++: /data/data/com.termux/files/home/termux-app/app/src/main/cpp/Android.mk debug|arm64-v8a : removing stale contents from '/data/data/com.termux/files/home/termux-app/app/build/.cxx/Debug/316i3u41/arm64-v8a'
+C/C++: /data/data/com.termux/files/home/termux-app/app/src/main/cpp/Android.mk debug|arm64-v8a : created folder '/data/data/com.termux/files/home/termux-app/app/build/.cxx/Debug/316i3u41/arm64-v8a'
+C/C++: /data/data/com.termux/files/home/termux-app/app/src/main/cpp/Android.mk debug|arm64-v8a : executing ndkBuild /data/data/com.termux/files/home/android-sdk/ndk/29.0.14206865/ndk-build \
+  NDK_PROJECT_PATH=null \
+  APP_BUILD_SCRIPT=/data/data/com.termux/files/home/termux-app/app/src/main/cpp/Android.mk \
+  APP_ABI=arm64-v8a \
+  NDK_ALL_ABIS=arm64-v8a \
+  NDK_DEBUG=1 \
+  APP_PLATFORM=android-21 \
+  NDK_OUT=/data/data/com.termux/files/home/termux-app/app/build/intermediates/cxx/Debug/316i3u41/obj \
+  NDK_LIBS_OUT=/data/data/com.termux/files/home/termux-app/app/build/intermediates/cxx/Debug/316i3u41/lib \
+  APP_CFLAGS+=-std=c11 \
+  APP_CFLAGS+=-Wall \
+  APP_CFLAGS+=-Wextra \
+  APP_CFLAGS+=-Werror \
+  APP_CFLAGS+=-Os \
+  APP_CFLAGS+=-fno-stack-protector \
+  APP_CFLAGS+=-Wl,--gc-sections \
+  APP_SHORT_COMMANDS=false \
+  LOCAL_SHORT_COMMANDS=false \
+  -B \
+  -n
+
+C/C++: /data/data/com.termux/files/home/termux-app/app/src/main/cpp/Android.mk debug|arm64-v8a : /data/data/com.termux/files/home/android-sdk/ndk/29.0.14206865/ndk-build \
+  NDK_PROJECT_PATH=null \
+  APP_BUILD_SCRIPT=/data/data/com.termux/files/home/termux-app/app/src/main/cpp/Android.mk \
+  APP_ABI=arm64-v8a \
+  NDK_ALL_ABIS=arm64-v8a \
+  NDK_DEBUG=1 \
+  APP_PLATFORM=android-21 \
+  NDK_OUT=/data/data/com.termux/files/home/termux-app/app/build/intermediates/cxx/Debug/316i3u41/obj \
+  NDK_LIBS_OUT=/data/data/com.termux/files/home/termux-app/app/build/intermediates/cxx/Debug/316i3u41/lib \
+  APP_CFLAGS+=-std=c11 \
+  APP_CFLAGS+=-Wall \
+  APP_CFLAGS+=-Wextra \
+  APP_CFLAGS+=-Werror \
+  APP_CFLAGS+=-Os \
+  APP_CFLAGS+=-fno-stack-protector \
+  APP_CFLAGS+=-Wl,--gc-sections \
+  APP_SHORT_COMMANDS=false \
+  LOCAL_SHORT_COMMANDS=false \
+  -B \
+  -n
+
+Starting process 'command '/data/data/com.termux/files/home/android-sdk/ndk/29.0.14206865/ndk-build''. Working directory: /data/data/com.termux/files/home/termux-app/app Command: /data/data/com.termux/files/home/android-sdk/ndk/29.0.14206865/ndk-build NDK_PROJECT_PATH=null APP_BUILD_SCRIPT=/data/data/com.termux/files/home/termux-app/app/src/main/cpp/Android.mk APP_ABI=arm64-v8a NDK_ALL_ABIS=arm64-v8a NDK_DEBUG=1 APP_PLATFORM=android-21 NDK_OUT=/data/data/com.termux/files/home/termux-app/app/build/intermediates/cxx/Debug/316i3u41/obj NDK_LIBS_OUT=/data/data/com.termux/files/home/termux-app/app/build/intermediates/cxx/Debug/316i3u41/lib APP_CFLAGS+=-std=c11 APP_CFLAGS+=-Wall APP_CFLAGS+=-Wextra APP_CFLAGS+=-Werror APP_CFLAGS+=-Os APP_CFLAGS+=-fno-stack-protector APP_CFLAGS+=-Wl,--gc-sections APP_SHORT_COMMANDS=false LOCAL_SHORT_COMMANDS=false -B -n
+Successfully started process 'command '/data/data/com.termux/files/home/android-sdk/ndk/29.0.14206865/ndk-build''
+C/C++: /data/data/com.termux/files/home/termux-app/app/src/main/cpp/Android.mk debug|arm64-v8a : Received process result: 1
+C/C++: /data/data/com.termux/files/home/termux-app/app/src/main/cpp/Android.mk debug|arm64-v8a : JSON generation completed with problem. Exception: com.android.ide.common.process.ProcessException: ERROR: Unknown host CPU architecture: aarch64
+
+C++ build system [configure] failed while executing:
+    /data/data/com.termux/files/home/android-sdk/ndk/29.0.14206865/ndk-build \
+      NDK_PROJECT_PATH=null \
+      APP_BUILD_SCRIPT=/data/data/com.termux/files/home/termux-app/app/src/main/cpp/Android.mk \
+      APP_ABI=arm64-v8a \
+      NDK_ALL_ABIS=arm64-v8a \
+      NDK_DEBUG=1 \
+      APP_PLATFORM=android-21 \
+      NDK_OUT=/data/data/com.termux/files/home/termux-app/app/build/intermediates/cxx/Debug/316i3u41/obj \
+      NDK_LIBS_OUT=/data/data/com.termux/files/home/termux-app/app/build/intermediates/cxx/Debug/316i3u41/lib \
+      APP_CFLAGS+=-std=c11 \
+      APP_CFLAGS+=-Wall \
+      APP_CFLAGS+=-Wextra \
+      APP_CFLAGS+=-Werror \
+      APP_CFLAGS+=-Os \
+      APP_CFLAGS+=-fno-stack-protector \
+      APP_CFLAGS+=-Wl,--gc-sections \
+      APP_SHORT_COMMANDS=false \
+      LOCAL_SHORT_COMMANDS=false \
+      -B \
+      -n
+  from /data/data/com.termux/files/home/termux-app/app
+C/C++: /data/data/com.termux/files/home/termux-app/app/src/main/cpp/Android.mk debug|arm64-v8a : Writing build model to /data/data/com.termux/files/home/termux-app/app/build/intermediates/cxx/Debug/316i3u41/logs/arm64-v8a/build_model.json
+
+> Task :app:mergeProjectDexDebug
+Caching disabled for task ':app:mergeProjectDexDebug' because:
+  Build cache is disabled
+Task ':app:mergeProjectDexDebug' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':app:mergeProjectDexDebug'.
+Merging to '/data/data/com.termux/files/home/termux-app/app/build/intermediates/dex/debug/mergeProjectDexDebug/9' with D8 from all or a subset of dex files in /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, and from all global synthetics files in 
+Merging to '/data/data/com.termux/files/home/termux-app/app/build/intermediates/dex/debug/mergeProjectDexDebug/2' with D8 from all or a subset of dex files in /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, and from all global synthetics files in 
+Merging to '/data/data/com.termux/files/home/termux-app/app/build/intermediates/dex/debug/mergeProjectDexDebug/1' with D8 from all or a subset of dex files in /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, and from all global synthetics files in 
+Merging to '/data/data/com.termux/files/home/termux-app/app/build/intermediates/dex/debug/mergeProjectDexDebug/5' with D8 from all or a subset of dex files in /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, and from all global synthetics files in 
+Merging to '/data/data/com.termux/files/home/termux-app/app/build/intermediates/dex/debug/mergeProjectDexDebug/4' with D8 from all or a subset of dex files in /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, and from all global synthetics files in 
+Merging to '/data/data/com.termux/files/home/termux-app/app/build/intermediates/dex/debug/mergeProjectDexDebug/0' with D8 from all or a subset of dex files in /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out/135e84efd067f55d14a73efc4295421a42c4fa35eee8882e895c8b33a4489443_0.jar, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out/135e84efd067f55d14a73efc4295421a42c4fa35eee8882e895c8b33a4489443_1.jar, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out/135e84efd067f55d14a73efc4295421a42c4fa35eee8882e895c8b33a4489443_2.jar, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out/135e84efd067f55d14a73efc4295421a42c4fa35eee8882e895c8b33a4489443_3.jar, and from all global synthetics files in 
+Merging to '/data/data/com.termux/files/home/termux-app/app/build/intermediates/dex/debug/mergeProjectDexDebug/10' with D8 from all or a subset of dex files in /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, and from all global synthetics files in 
+Merging to '/data/data/com.termux/files/home/termux-app/app/build/intermediates/dex/debug/mergeProjectDexDebug/12' with D8 from all or a subset of dex files in /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, and from all global synthetics files in 
+Merging to '/data/data/com.termux/files/home/termux-app/app/build/intermediates/dex/debug/mergeProjectDexDebug/14' with D8 from all or a subset of dex files in /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, and from all global synthetics files in 
+Merging to '/data/data/com.termux/files/home/termux-app/app/build/intermediates/dex/debug/mergeProjectDexDebug/15' with D8 from all or a subset of dex files in /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, and from all global synthetics files in 
+Merging to '/data/data/com.termux/files/home/termux-app/app/build/intermediates/dex/debug/mergeProjectDexDebug/11' with D8 from all or a subset of dex files in /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, and from all global synthetics files in 
+Merging to '/data/data/com.termux/files/home/termux-app/app/build/intermediates/dex/debug/mergeProjectDexDebug/7' with D8 from all or a subset of dex files in /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, /data/data/com.termux/files/home/termux-app/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out, and from all global synthetics files in 
+
+[Incubating] Problems report is available at: file:///data/data/com.termux/files/home/termux-app/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:configureNdkBuildDebug[arm64-v8a]'.
+> [CXX1429] error when building with ndkBuild using /data/data/com.termux/files/home/termux-app/app/src/main/cpp/Android.mk: ERROR: Unknown host CPU architecture: aarch64
+  
+  C++ build system [configure] failed while executing:
+      /data/data/com.termux/files/home/android-sdk/ndk/29.0.14206865/ndk-build \
+        NDK_PROJECT_PATH=null \
+        APP_BUILD_SCRIPT=/data/data/com.termux/files/home/termux-app/app/src/main/cpp/Android.mk \
+        APP_ABI=arm64-v8a \
+        NDK_ALL_ABIS=arm64-v8a \
+        NDK_DEBUG=1 \
+        APP_PLATFORM=android-21 \
+        NDK_OUT=/data/data/com.termux/files/home/termux-app/app/build/intermediates/cxx/Debug/316i3u41/obj \
+        NDK_LIBS_OUT=/data/data/com.termux/files/home/termux-app/app/build/intermediates/cxx/Debug/316i3u41/lib \
+        APP_CFLAGS+=-std=c11 \
+        APP_CFLAGS+=-Wall \
+        APP_CFLAGS+=-Wextra \
+        APP_CFLAGS+=-Werror \
+        APP_CFLAGS+=-Os \
+        APP_CFLAGS+=-fno-stack-protector \
+        APP_CFLAGS+=-Wl,--gc-sections \
+        APP_SHORT_COMMANDS=false \
+        LOCAL_SHORT_COMMANDS=false \
+        -B \
+        -n
+    from /data/data/com.termux/files/home/termux-app/app : com.android.ide.common.process.ProcessException: ERROR: Unknown host CPU architecture: aarch64
+  
+  C++ build system [configure] failed while executing:
+      /data/data/com.termux/files/home/android-sdk/ndk/29.0.14206865/ndk-build \
+        NDK_PROJECT_PATH=null \
+        APP_BUILD_SCRIPT=/data/data/com.termux/files/home/termux-app/app/src/main/cpp/Android.mk \
+        APP_ABI=arm64-v8a \
+        NDK_ALL_ABIS=arm64-v8a \
+        NDK_DEBUG=1 \
+        APP_PLATFORM=android-21 \
+        NDK_OUT=/data/data/com.termux/files/home/termux-app/app/build/intermediates/cxx/Debug/316i3u41/obj \
+        NDK_LIBS_OUT=/data/data/com.termux/files/home/termux-app/app/build/intermediates/cxx/Debug/316i3u41/lib \
+        APP_CFLAGS+=-std=c11 \
+        APP_CFLAGS+=-Wall \
+        APP_CFLAGS+=-Wextra \
+        APP_CFLAGS+=-Werror \
+        APP_CFLAGS+=-Os \
+        APP_CFLAGS+=-fno-stack-protector \
+        APP_CFLAGS+=-Wl,--gc-sections \
+        APP_SHORT_COMMANDS=false \
+        LOCAL_SHORT_COMMANDS=false \
+        -B \
+        -n
+    from /data/data/com.termux/files/home/termux-app/app
+  	at com.android.build.gradle.internal.cxx.process.ExecuteProcessKt.execute(ExecuteProcess.kt:288)
+  	at com.android.build.gradle.internal.cxx.process.ExecuteProcessKt$executeProcess$1.invoke(ExecuteProcess.kt:108)
+  	at com.android.build.gradle.internal.cxx.process.ExecuteProcessKt$executeProcess$1.invoke(ExecuteProcess.kt:106)
+  	at com.android.build.gradle.internal.cxx.timing.TimingEnvironmentKt.time(TimingEnvironment.kt:32)
+  	at com.android.build.gradle.internal.cxx.process.ExecuteProcessKt.executeProcess(ExecuteProcess.kt:106)
+  	at com.android.build.gradle.internal.cxx.process.ExecuteProcessKt.executeProcess$default(ExecuteProcess.kt:85)
+  	at com.android.build.gradle.tasks.NdkBuildExternalNativeJsonGenerator.executeProcess(NdkBuildExternalNativeJsonGenerator.kt:73)
+  	at com.android.build.gradle.tasks.ExternalNativeJsonGenerator$configureOneAbi$1$1$3.invoke(ExternalNativeJsonGenerator.kt:247)
+  	at com.android.build.gradle.tasks.ExternalNativeJsonGenerator$configureOneAbi$1$1$3.invoke(ExternalNativeJsonGenerator.kt:247)
+  	at com.android.build.gradle.internal.cxx.timing.TimingEnvironmentKt.time(TimingEnvironment.kt:32)
+  	at com.android.build.gradle.tasks.ExternalNativeJsonGenerator.configureOneAbi(ExternalNativeJsonGenerator.kt:247)
+  	at com.android.build.gradle.tasks.ExternalNativeJsonGenerator.configure(ExternalNativeJsonGenerator.kt:113)
+  	at com.android.build.gradle.tasks.ExternalNativeBuildJsonTask.doTaskAction(ExternalNativeBuildJsonTask.kt:89)
+  	at com.android.build.gradle.internal.tasks.UnsafeOutputsTask$taskAction$$inlined$recordTaskAction$1.invoke(BaseTask.kt:78)
+  	at com.android.build.gradle.internal.tasks.Blocks.recordSpan(Blocks.java:51)
+  	at com.android.build.gradle.internal.tasks.UnsafeOutputsTask.taskAction(UnsafeOutputsTask.kt:81)
+  	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+  	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+  	at org.gradle.internal.reflect.JavaMethod.invoke(JavaMethod.java:125)
+  	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.doExecute(StandardTaskAction.java:58)
+  	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:51)
+  	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:29)
+  	at org.gradle.api.internal.tasks.execution.TaskExecution$3.run(TaskExecution.java:252)
+  	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:29)
+  	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:26)
+  	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+  	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+  	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+  	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+  	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:47)
+  	at org.gradle.api.internal.tasks.execution.TaskExecution.executeAction(TaskExecution.java:237)
+  	at org.gradle.api.internal.tasks.execution.TaskExecution.executeActions(TaskExecution.java:220)
+  	at org.gradle.api.internal.tasks.execution.TaskExecution.executeWithPreviousOutputFiles(TaskExecution.java:203)
+  	at org.gradle.api.internal.tasks.execution.TaskExecution.execute(TaskExecution.java:170)
+  	at org.gradle.internal.execution.steps.ExecuteStep.executeInternal(ExecuteStep.java:105)
+  	at org.gradle.internal.execution.steps.ExecuteStep.access$000(ExecuteStep.java:44)
+  	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:59)
+  	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:56)
+  	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+  	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+  	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+  	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+  	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+  	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+  	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+  	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:56)
+  	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:44)
+  	at org.gradle.internal.execution.steps.CancelExecutionStep.execute(CancelExecutionStep.java:42)
+  	at org.gradle.internal.execution.steps.TimeoutStep.executeWithoutTimeout(TimeoutStep.java:75)
+  	at org.gradle.internal.execution.steps.TimeoutStep.execute(TimeoutStep.java:55)
+  	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:50)
+  	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:28)
+  	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:68)
+  	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:38)
+  	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:61)
+  	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:26)
+  	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:69)
+  	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:46)
+  	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:39)
+  	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:28)
+  	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(BuildCacheStep.java:189)
+  	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$1(BuildCacheStep.java:75)
+  	at org.gradle.internal.Either$Right.fold(Either.java:176)
+  	at org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+  	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:73)
+  	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:48)
+  	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:46)
+  	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:35)
+  	at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUpToDateStep.java:75)
+  	at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(SkipUpToDateStep.java:53)
+  	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+  	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:53)
+  	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:35)
+  	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+  	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+  	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:49)
+  	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:27)
+  	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:71)
+  	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:39)
+  	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:64)
+  	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:35)
+  	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:62)
+  	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:40)
+  	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:76)
+  	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:45)
+  	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.executeWithNonEmptySources(AbstractSkipEmptyWorkStep.java:136)
+  	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:61)
+  	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:38)
+  	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedStep.execute(MarkSnapshottingInputsStartedStep.java:38)
+  	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:36)
+  	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:23)
+  	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:75)
+  	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:41)
+  	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$execute$0(AssignMutableWorkspaceStep.java:35)
+  	at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(TaskExecution.java:297)
+  	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:31)
+  	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:22)
+  	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:40)
+  	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:23)
+  	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.lambda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+  	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+  	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:67)
+  	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:39)
+  	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:46)
+  	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:34)
+  	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:44)
+  	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:31)
+  	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:64)
+  	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:132)
+  	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:121)
+  	at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecuter.execute(ProblemsTaskPathTrackingTaskExecuter.java:41)
+  	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+  	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+  	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+  	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+  	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+  	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+  	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+  	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+  	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+  	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+  	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+  	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+  	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+  	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+  	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+  	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+  	at org.gradle.execution.plan.DefaultNodeExecutor.executeLocalTaskNode(DefaultNodeExecutor.java:55)
+  	at org.gradle.execution.plan.DefaultNodeExecutor.execute(DefaultNodeExecutor.java:34)
+  	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:355)
+  	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:343)
+  	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:339)
+  	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:84)
+  	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:339)
+  	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:328)
+  	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:459)
+  	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:376)
+  	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+  	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+  	at java.base/java.lang.Thread.run(Thread.java:1583)
+  Caused by: com.android.ide.common.process.ProcessException: Error while executing process /data/data/com.termux/files/home/android-sdk/ndk/29.0.14206865/ndk-build with arguments {NDK_PROJECT_PATH=null APP_BUILD_SCRIPT=/data/data/com.termux/files/home/termux-app/app/src/main/cpp/Android.mk APP_ABI=arm64-v8a NDK_ALL_ABIS=arm64-v8a NDK_DEBUG=1 APP_PLATFORM=android-21 NDK_OUT=/data/data/com.termux/files/home/termux-app/app/build/intermediates/cxx/Debug/316i3u41/obj NDK_LIBS_OUT=/data/data/com.termux/files/home/termux-app/app/build/intermediates/cxx/Debug/316i3u41/lib APP_CFLAGS+=-std=c11 APP_CFLAGS+=-Wall APP_CFLAGS+=-Wextra APP_CFLAGS+=-Werror APP_CFLAGS+=-Os APP_CFLAGS+=-fno-stack-protector APP_CFLAGS+=-Wl,--gc-sections APP_SHORT_COMMANDS=false LOCAL_SHORT_COMMANDS=false -B -n}
+  	at com.android.build.gradle.internal.process.GradleProcessResult.buildProcessException(GradleProcessResult.java:73)
+  	at com.android.build.gradle.internal.process.GradleProcessResult.assertNormalExitValue(GradleProcessResult.java:48)
+  	at com.android.build.gradle.internal.cxx.process.ExecuteProcessKt.execute(ExecuteProcess.kt:277)
+  	... 141 more
+  Caused by: org.gradle.process.ProcessExecutionException: Process 'command '/data/data/com.termux/files/home/android-sdk/ndk/29.0.14206865/ndk-build'' finished with non-zero exit value 1
+  	at org.gradle.process.internal.DefaultExecHandle$ExecResultImpl.assertNormalExitValue(DefaultExecHandle.java:450)
+  	at com.android.build.gradle.internal.process.GradleProcessResult.assertNormalExitValue(GradleProcessResult.java:46)
+  	... 142 more
+
+
+* Try:
+> Run with --debug option to get more log output.
+> Run with --scan to generate a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+* Exception is:
+org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':app:configureNdkBuildDebug[arm64-v8a]'.
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.lambda$executeIfValid$1(ExecuteActionsTaskExecuter.java:135)
+	at org.gradle.internal.Try$Failure.ifSuccessfulOrElse(Try.java:288)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:133)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:121)
+	at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecuter.execute(ProblemsTaskPathTrackingTaskExecuter.java:41)
+	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+	at org.gradle.execution.plan.DefaultNodeExecutor.executeLocalTaskNode(DefaultNodeExecutor.java:55)
+	at org.gradle.execution.plan.DefaultNodeExecutor.execute(DefaultNodeExecutor.java:34)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:355)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:343)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:339)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:84)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:339)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:328)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:459)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:376)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
+Caused by: com.android.builder.errors.EvalIssueException: [CXX1429] error when building with ndkBuild using /data/data/com.termux/files/home/termux-app/app/src/main/cpp/Android.mk: ERROR: Unknown host CPU architecture: aarch64
+
+C++ build system [configure] failed while executing:
+    /data/data/com.termux/files/home/android-sdk/ndk/29.0.14206865/ndk-build \
+      NDK_PROJECT_PATH=null \
+      APP_BUILD_SCRIPT=/data/data/com.termux/files/home/termux-app/app/src/main/cpp/Android.mk \
+      APP_ABI=arm64-v8a \
+      NDK_ALL_ABIS=arm64-v8a \
+      NDK_DEBUG=1 \
+      APP_PLATFORM=android-21 \
+      NDK_OUT=/data/data/com.termux/files/home/termux-app/app/build/intermediates/cxx/Debug/316i3u41/obj \
+      NDK_LIBS_OUT=/data/data/com.termux/files/home/termux-app/app/build/intermediates/cxx/Debug/316i3u41/lib \
+      APP_CFLAGS+=-std=c11 \
+      APP_CFLAGS+=-Wall \
+      APP_CFLAGS+=-Wextra \
+      APP_CFLAGS+=-Werror \
+      APP_CFLAGS+=-Os \
+      APP_CFLAGS+=-fno-stack-protector \
+      APP_CFLAGS+=-Wl,--gc-sections \
+      APP_SHORT_COMMANDS=false \
+      LOCAL_SHORT_COMMANDS=false \
+      -B \
+      -n
+  from /data/data/com.termux/files/home/termux-app/app : com.android.ide.common.process.ProcessException: ERROR: Unknown host CPU architecture: aarch64
+
+C++ build system [configure] failed while executing:
+    /data/data/com.termux/files/home/android-sdk/ndk/29.0.14206865/ndk-build \
+      NDK_PROJECT_PATH=null \
+      APP_BUILD_SCRIPT=/data/data/com.termux/files/home/termux-app/app/src/main/cpp/Android.mk \
+      APP_ABI=arm64-v8a \
+      NDK_ALL_ABIS=arm64-v8a \
+      NDK_DEBUG=1 \
+      APP_PLATFORM=android-21 \
+      NDK_OUT=/data/data/com.termux/files/home/termux-app/app/build/intermediates/cxx/Debug/316i3u41/obj \
+      NDK_LIBS_OUT=/data/data/com.termux/files/home/termux-app/app/build/intermediates/cxx/Debug/316i3u41/lib \
+      APP_CFLAGS+=-std=c11 \
+      APP_CFLAGS+=-Wall \
+      APP_CFLAGS+=-Wextra \
+      APP_CFLAGS+=-Werror \
+      APP_CFLAGS+=-Os \
+      APP_CFLAGS+=-fno-stack-protector \
+      APP_CFLAGS+=-Wl,--gc-sections \
+      APP_SHORT_COMMANDS=false \
+      LOCAL_SHORT_COMMANDS=false \
+      -B \
+      -n
+  from /data/data/com.termux/files/home/termux-app/app
+	at com.android.build.gradle.internal.cxx.process.ExecuteProcessKt.execute(ExecuteProcess.kt:288)
+	at com.android.build.gradle.internal.cxx.process.ExecuteProcessKt$executeProcess$1.invoke(ExecuteProcess.kt:108)
+	at com.android.build.gradle.internal.cxx.process.ExecuteProcessKt$executeProcess$1.invoke(ExecuteProcess.kt:106)
+	at com.android.build.gradle.internal.cxx.timing.TimingEnvironmentKt.time(TimingEnvironment.kt:32)
+	at com.android.build.gradle.internal.cxx.process.ExecuteProcessKt.executeProcess(ExecuteProcess.kt:106)
+	at com.android.build.gradle.internal.cxx.process.ExecuteProcessKt.executeProcess$default(ExecuteProcess.kt:85)
+	at com.android.build.gradle.tasks.NdkBuildExternalNativeJsonGenerator.executeProcess(NdkBuildExternalNativeJsonGenerator.kt:73)
+	at com.android.build.gradle.tasks.ExternalNativeJsonGenerator$configureOneAbi$1$1$3.invoke(ExternalNativeJsonGenerator.kt:247)
+	at com.android.build.gradle.tasks.ExternalNativeJsonGenerator$configureOneAbi$1$1$3.invoke(ExternalNativeJsonGenerator.kt:247)
+	at com.android.build.gradle.internal.cxx.timing.TimingEnvironmentKt.time(TimingEnvironment.kt:32)
+	at com.android.build.gradle.tasks.ExternalNativeJsonGenerator.configureOneAbi(ExternalNativeJsonGenerator.kt:247)
+	at com.android.build.gradle.tasks.ExternalNativeJsonGenerator.configure(ExternalNativeJsonGenerator.kt:113)
+	at com.android.build.gradle.tasks.ExternalNativeBuildJsonTask.doTaskAction(ExternalNativeBuildJsonTask.kt:89)
+	at com.android.build.gradle.internal.tasks.UnsafeOutputsTask$taskAction$$inlined$recordTaskAction$1.invoke(BaseTask.kt:78)
+	at com.android.build.gradle.internal.tasks.Blocks.recordSpan(Blocks.java:51)
+	at com.android.build.gradle.internal.tasks.UnsafeOutputsTask.taskAction(UnsafeOutputsTask.kt:81)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.gradle.internal.reflect.JavaMethod.invoke(JavaMethod.java:125)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.doExecute(StandardTaskAction.java:58)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:51)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:29)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$3.run(TaskExecution.java:252)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:29)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:26)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:47)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeAction(TaskExecution.java:237)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeActions(TaskExecution.java:220)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeWithPreviousOutputFiles(TaskExecution.java:203)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.execute(TaskExecution.java:170)
+	at org.gradle.internal.execution.steps.ExecuteStep.executeInternal(ExecuteStep.java:105)
+	at org.gradle.internal.execution.steps.ExecuteStep.access$000(ExecuteStep.java:44)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:59)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:56)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:56)
+	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:44)
+	at org.gradle.internal.execution.steps.CancelExecutionStep.execute(CancelExecutionStep.java:42)
+	at org.gradle.internal.execution.steps.TimeoutStep.executeWithoutTimeout(TimeoutStep.java:75)
+	at org.gradle.internal.execution.steps.TimeoutStep.execute(TimeoutStep.java:55)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:50)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:28)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:68)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:38)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:61)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:26)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:69)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:46)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:39)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:28)
+	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(BuildCacheStep.java:189)
+	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$1(BuildCacheStep.java:75)
+	at org.gradle.internal.Either$Right.fold(Either.java:176)
+	at org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:73)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:48)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:46)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:35)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUpToDateStep.java:75)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(SkipUpToDateStep.java:53)
+	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:35)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:49)
+	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:27)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:71)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:39)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:64)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:35)
+	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:62)
+	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:40)
+	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:76)
+	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:45)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.executeWithNonEmptySources(AbstractSkipEmptyWorkStep.java:136)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:61)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:38)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedStep.execute(MarkSnapshottingInputsStartedStep.java:38)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:36)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:23)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:75)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:41)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$execute$0(AssignMutableWorkspaceStep.java:35)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(TaskExecution.java:297)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:31)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:22)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:40)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:23)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.lambda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:39)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:46)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:34)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:44)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:31)
+	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:64)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:132)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:121)
+	at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecuter.execute(ProblemsTaskPathTrackingTaskExecuter.java:41)
+	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+	at org.gradle.execution.plan.DefaultNodeExecutor.executeLocalTaskNode(DefaultNodeExecutor.java:55)
+	at org.gradle.execution.plan.DefaultNodeExecutor.execute(DefaultNodeExecutor.java:34)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:355)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:343)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:339)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:84)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:339)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:328)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:459)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:376)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.android.ide.common.process.ProcessException: Error while executing process /data/data/com.termux/files/home/android-sdk/ndk/29.0.14206865/ndk-build with arguments {NDK_PROJECT_PATH=null APP_BUILD_SCRIPT=/data/data/com.termux/files/home/termux-app/app/src/main/cpp/Android.mk APP_ABI=arm64-v8a NDK_ALL_ABIS=arm64-v8a NDK_DEBUG=1 APP_PLATFORM=android-21 NDK_OUT=/data/data/com.termux/files/home/termux-app/app/build/intermediates/cxx/Debug/316i3u41/obj NDK_LIBS_OUT=/data/data/com.termux/files/home/termux-app/app/build/intermediates/cxx/Debug/316i3u41/lib APP_CFLAGS+=-std=c11 APP_CFLAGS+=-Wall APP_CFLAGS+=-Wextra APP_CFLAGS+=-Werror APP_CFLAGS+=-Os APP_CFLAGS+=-fno-stack-protector APP_CFLAGS+=-Wl,--gc-sections APP_SHORT_COMMANDS=false LOCAL_SHORT_COMMANDS=false -B -n}
+	at com.android.build.gradle.internal.process.GradleProcessResult.buildProcessException(GradleProcessResult.java:73)
+	at com.android.build.gradle.internal.process.GradleProcessResult.assertNormalExitValue(GradleProcessResult.java:48)
+	at com.android.build.gradle.internal.cxx.process.ExecuteProcessKt.execute(ExecuteProcess.kt:277)
+	... 141 more
+Caused by: org.gradle.process.ProcessExecutionException: Process 'command '/data/data/com.termux/files/home/android-sdk/ndk/29.0.14206865/ndk-build'' finished with non-zero exit value 1
+	at org.gradle.process.internal.DefaultExecHandle$ExecResultImpl.assertNormalExitValue(DefaultExecHandle.java:450)
+	at com.android.build.gradle.internal.process.GradleProcessResult.assertNormalExitValue(GradleProcessResult.java:46)
+	... 142 more
+
+	at com.android.builder.errors.IssueReporter.reportError(IssueReporter.kt:119)
+	at com.android.builder.errors.IssueReporter.reportError$default(IssueReporter.kt:114)
+	at com.android.build.gradle.internal.cxx.logging.IssueReporterLoggingEnvironment.log(IssueReporterLoggingEnvironment.kt:113)
+	at com.android.build.gradle.internal.cxx.logging.ThreadLoggingEnvironment$Companion.reportFormattedErrorToCurrentLogger(LoggingEnvironment.kt:230)
+	at com.android.build.gradle.internal.cxx.logging.LoggingEnvironmentKt.errorln(LoggingEnvironment.kt:62)
+	at com.android.build.gradle.tasks.ExternalNativeJsonGenerator.configure(ExternalNativeJsonGenerator.kt:121)
+	at com.android.build.gradle.tasks.ExternalNativeBuildJsonTask.doTaskAction(ExternalNativeBuildJsonTask.kt:89)
+	at com.android.build.gradle.internal.tasks.UnsafeOutputsTask$taskAction$$inlined$recordTaskAction$1.invoke(BaseTask.kt:78)
+	at com.android.build.gradle.internal.tasks.Blocks.recordSpan(Blocks.java:51)
+	at com.android.build.gradle.internal.tasks.UnsafeOutputsTask.taskAction(UnsafeOutputsTask.kt:81)
+	at org.gradle.internal.reflect.JavaMethod.invoke(JavaMethod.java:125)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.doExecute(StandardTaskAction.java:58)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:51)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:29)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$3.run(TaskExecution.java:252)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:29)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:26)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:47)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeAction(TaskExecution.java:237)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeActions(TaskExecution.java:220)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeWithPreviousOutputFiles(TaskExecution.java:203)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.execute(TaskExecution.java:170)
+	at org.gradle.internal.execution.steps.ExecuteStep.executeInternal(ExecuteStep.java:105)
+	at org.gradle.internal.execution.steps.ExecuteStep.access$000(ExecuteStep.java:44)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:59)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:56)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:56)
+	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:44)
+	at org.gradle.internal.execution.steps.CancelExecutionStep.execute(CancelExecutionStep.java:42)
+	at org.gradle.internal.execution.steps.TimeoutStep.executeWithoutTimeout(TimeoutStep.java:75)
+	at org.gradle.internal.execution.steps.TimeoutStep.execute(TimeoutStep.java:55)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:50)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:28)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:68)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:38)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:61)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:26)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:69)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:46)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:39)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:28)
+	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(BuildCacheStep.java:189)
+	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$1(BuildCacheStep.java:75)
+	at org.gradle.internal.Either$Right.fold(Either.java:176)
+	at org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:73)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:48)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:46)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:35)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUpToDateStep.java:75)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(SkipUpToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:35)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:49)
+	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:27)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:71)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:39)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:64)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:35)
+	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:62)
+	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:40)
+	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:76)
+	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:45)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.executeWithNonEmptySources(AbstractSkipEmptyWorkStep.java:136)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:61)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:38)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedStep.execute(MarkSnapshottingInputsStartedStep.java:38)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:36)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:23)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:75)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:41)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$execute$0(AssignMutableWorkspaceStep.java:35)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(TaskExecution.java:297)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:31)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:22)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:40)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:23)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.lambda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:39)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:46)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:34)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:44)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:31)
+	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:64)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:132)
+	... 30 more
+
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 20s
+78 actionable tasks: 4 executed, 74 up-to-date
